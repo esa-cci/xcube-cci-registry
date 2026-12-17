@@ -27,6 +27,11 @@
             "type": "string",
             "description": "Stable identifier for the product collection or dataset family that groups related dataset versions and variants."
           },
+          "ceda_collection_id": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{32}$",
+            "description": "Collection identifier assigned by CEDA. Multiple canonical dataset entries may share this identifier."
+          },
           "title": {
             "type": "string"
           },
