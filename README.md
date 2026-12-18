@@ -56,3 +56,14 @@ reports/
 - Build outputs should be reproducible and traceable through `build_info.json`.
 - Reports are for review; machine-readable JSON artifacts are the primary
   integration surface.
+
+## Release catalog
+
+The mutable release catalog is published to GitHub Pages by the
+`publish-release-catalog` workflow. It is generated from GitHub releases and
+their `build_info.json` files and is not part of a tagged registry snapshot.
+
+- `https://esa-cci.github.io/xcube-cci-registry/latest.json` maps supported
+  `xcube-cci` versions to their latest compatible registry release.
+- `https://esa-cci.github.io/xcube-cci-registry/releases/<tag>.json` describes
+  one immutable registry release and its commit-pinned artifacts.
