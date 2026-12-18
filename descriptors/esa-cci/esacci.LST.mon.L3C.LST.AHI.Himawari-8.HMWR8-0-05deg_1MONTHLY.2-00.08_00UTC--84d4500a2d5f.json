@@ -1,0 +1,727 @@
+{
+    "attrs": {
+        "abstract": "This dataset contains monthly land surface temperatures (LST) and their uncertainty estimates from the Advanced Himawari Imager (AHI) onboard Himawari geostationary satellites (Himawari-8 and Himawari-9). The surface temperatures are averaged every hour and distributed on a regular latitude-longitude grid with a resolution of 0.05\u00bax0.05\u00ba. The coverage is limited to land surfaces within the Himawari disk, which encompasses Australia and part of Asia. LSTs are estimated from infrared measurements using a split-window algorithm and are only available under clear-sky conditions. The dataset was produced by the Portuguese Institute for Sea and Atmosphere (IPMA) as part of the ESA Land Surface Temperature Climate Change Initiative. The reader is referred to the LST_cci website for more information about how the data record was derived, and how to use the data and associated quality flags and estimated uncertainty.",
+        "catalog_url": "https://catalogue.ceda.ac.uk/uuid/cd07a8fab39d42e48f8657297a25b3f6",
+        "cci_project": "LST",
+        "comment": "These data were produced as part of the ESA LST CCI project",
+        "data_type": "LST",
+        "ecv": "LST",
+        "history": "Created using software developed at IPMA",
+        "institute": "Instituto Portugu\u00eas do Mar e da Atmosfera",
+        "platform_id": "Himawari-8",
+        "processing_level": "L3C",
+        "product_string": "HMWR8-0-05deg_1MONTHLY",
+        "product_version": "2-00",
+        "project": "Climate Change Initiative - European Space Agency",
+        "publication_date": "2026-07-01T10:28:02",
+        "references": "http://cci.esa.int/lst",
+        "sensor_id": "AHI",
+        "source": "JAMI-JMA-L1-v1.0, ERA5-ECMWF-REA-c41r2, CAMEL-CIMMS-LSE-v3.0",
+        "title": "ESA Land Surface Temperature Climate Change Initiative (LST_cci): Monthly Himawari (HMWR8-9) level 3C (L3C) product (2015-2024), version 2.00",
+        "uuid": "cd07a8fab39d42e48f8657297a25b3f6"
+    },
+    "bbox": [
+        75.0,
+        -70.0,
+        -145.0,
+        70.0
+    ],
+    "coords": {
+        "channel": {
+            "attrs": {
+                "chunk_sizes": 2,
+                "data_type": "int16",
+                "dimensions": [
+                    "channel"
+                ],
+                "file_chunk_sizes": 2,
+                "file_dimensions": [
+                    "channel"
+                ],
+                "fill_value": -32768,
+                "long_name": "channel wavelength in microns",
+                "orig_data_type": "int16",
+                "scale_factor": 0.01,
+                "shape": [
+                    2
+                ],
+                "size": 2,
+                "units": "microns"
+            },
+            "dims": [
+                "channel"
+            ],
+            "dtype": "int16",
+            "name": "channel"
+        },
+        "lat": {
+            "attrs": {
+                "chunk_sizes": 3600,
+                "data_type": "float32",
+                "dimensions": [
+                    "lat"
+                ],
+                "file_chunk_sizes": 3600,
+                "file_dimensions": [
+                    "lat"
+                ],
+                "fill_value": -32768.0,
+                "long_name": "latitude_coordinates",
+                "orig_data_type": "float32",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    3600
+                ],
+                "size": 3600,
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_max": 90.0,
+                "valid_min": -90.0
+            },
+            "dims": [
+                "lat"
+            ],
+            "dtype": "float32",
+            "name": "lat"
+        },
+        "lon": {
+            "attrs": {
+                "chunk_sizes": 7200,
+                "data_type": "float32",
+                "dimensions": [
+                    "lon"
+                ],
+                "file_chunk_sizes": 7200,
+                "file_dimensions": [
+                    "lon"
+                ],
+                "fill_value": -32768.0,
+                "long_name": "longitude_coordinates",
+                "orig_data_type": "float32",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    7200
+                ],
+                "size": 7200,
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_max": 180.0,
+                "valid_min": -180.0
+            },
+            "dims": [
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "lon"
+        },
+        "time": {
+            "attrs": {
+                "calendar": "gregorian",
+                "chunk_sizes": 1,
+                "data_type": "float32",
+                "dimensions": [
+                    "time"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "time"
+                ],
+                "fill_value": -32768.0,
+                "long_name": "reference time of file",
+                "orig_data_type": "float32",
+                "shape": [
+                    85
+                ],
+                "size": "85",
+                "standard_name": "time",
+                "units": "seconds since 1981-01-01 00:00:00"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "float32",
+            "name": "time"
+        }
+    },
+    "crs": "WGS84",
+    "data_id": "esacci.LST.mon.L3C.LST.AHI.Himawari-8.HMWR8-0-05deg_1MONTHLY.2-00.08:00UTC",
+    "data_type": "dataset",
+    "data_vars": {
+        "dtime": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768.0,
+                "long_name": "time difference from reference time",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "seconds"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "dtime"
+        },
+        "lst": {
+            "attrs": {
+                "add_offset": 273.15,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "land surface temperature",
+                "orig_data_type": "int16",
+                "scale_factor": 0.01,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "Kelvin",
+                "valid_max": 7685,
+                "valid_min": -8315
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "lst"
+        },
+        "lst_unc_loc_atm": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "uncertainty from locally correlated errors on atmospheric scales",
+                "orig_data_type": "int16",
+                "scale_factor": 0.001,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "Kelvin",
+                "valid_max": 10000,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "lst_unc_loc_atm"
+        },
+        "lst_unc_loc_sfc": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "uncertainty from locally correlated errors on surface scales",
+                "orig_data_type": "int16",
+                "scale_factor": 0.001,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "Kelvin",
+                "valid_max": 10000,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "lst_unc_loc_sfc"
+        },
+        "lst_unc_ran": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "uncertainty from uncorrelated errors",
+                "orig_data_type": "int16",
+                "scale_factor": 0.001,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "Kelvin",
+                "valid_max": 10000,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "lst_unc_ran"
+        },
+        "lst_unc_sys": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": 1,
+                "data_type": "int16",
+                "dimensions": [
+                    "length_scale"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "length_scale"
+                ],
+                "fill_value": -32768,
+                "long_name": "uncertainty from large-scale systematic errors",
+                "orig_data_type": "int16",
+                "scale_factor": 0.001,
+                "shape": [
+                    1
+                ],
+                "size": 1,
+                "units": "Kelvin",
+                "valid_max": 10000,
+                "valid_min": 0
+            },
+            "dims": [
+                "length_scale"
+            ],
+            "dtype": "int16",
+            "name": "lst_unc_sys"
+        },
+        "lst_uncertainty": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "land surface temperature total uncertainty",
+                "orig_data_type": "int16",
+                "scale_factor": 0.001,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "Kelvin",
+                "valid_max": 10000,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "lst_uncertainty"
+        },
+        "n": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "Number of pixels averaged",
+                "orig_data_type": "int16",
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "1",
+                "valid_max": 9464,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "n"
+        },
+        "ncld": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "Number of pixels excluded",
+                "orig_data_type": "int16",
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "1",
+                "valid_max": 9464,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "ncld"
+        },
+        "sataz": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "satellite azimuth angle",
+                "orig_data_type": "int16",
+                "scale_factor": 0.01,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "degrees",
+                "valid_max": 18000,
+                "valid_min": -18000
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "sataz"
+        },
+        "satze": {
+            "attrs": {
+                "add_offset": 0.0,
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -32768,
+                "long_name": "satellite zenith angle",
+                "orig_data_type": "int16",
+                "scale_factor": 0.01,
+                "shape": [
+                    85,
+                    3600,
+                    7200
+                ],
+                "size": "2203200000",
+                "units": "degrees",
+                "valid_max": 18000,
+                "valid_min": 0
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int16",
+            "name": "satze"
+        }
+    },
+    "dims": {
+        "channel": 2,
+        "lat": 3600,
+        "length_scale": 1,
+        "lon": 7200,
+        "time": 85
+    },
+    "open_params_schema": {
+        "additionalProperties": false,
+        "properties": {
+            "bbox": {
+                "items": [
+                    {
+                        "maximum": -145.0,
+                        "minimum": 75.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 70.0,
+                        "minimum": -70.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": -145.0,
+                        "minimum": 75.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 70.0,
+                        "minimum": -70.0,
+                        "type": "number"
+                    }
+                ],
+                "type": "array"
+            },
+            "normalize_data": {
+                "default": true,
+                "type": "boolean"
+            },
+            "time_range": {
+                "items": [
+                    {
+                        "format": "date",
+                        "maxDate": "2023-12-31",
+                        "minDate": "2015-12-01",
+                        "type": "string"
+                    },
+                    {
+                        "format": "date",
+                        "maxDate": "2023-12-31",
+                        "minDate": "2015-12-01",
+                        "type": "string"
+                    }
+                ],
+                "type": "array"
+            },
+            "variable_names": {
+                "items": {
+                    "enum": [
+                        "dtime",
+                        "lst_unc_sys",
+                        "sataz",
+                        "satze",
+                        "lst",
+                        "n",
+                        "ncld",
+                        "lst_uncertainty",
+                        "lst_unc_ran",
+                        "lst_unc_loc_atm",
+                        "lst_unc_loc_sfc"
+                    ],
+                    "type": "string"
+                },
+                "type": "array"
+            }
+        },
+        "type": "object"
+    },
+    "spatial_res": 0.05,
+    "time_period": "1M",
+    "time_range": [
+        "2015-12-01",
+        "2023-12-31"
+    ]
+}

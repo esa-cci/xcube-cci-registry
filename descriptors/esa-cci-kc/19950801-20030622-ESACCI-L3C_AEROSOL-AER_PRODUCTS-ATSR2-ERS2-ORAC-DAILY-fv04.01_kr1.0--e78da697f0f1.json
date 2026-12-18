@@ -1,0 +1,3154 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.6",
+        "cdm_data_type": "grid",
+        "creator_URL": "http://www.atm.ox.ac.uk/project/ORAC/index.html",
+        "creator_email": "gareth.thomas@stfc.ac.uk",
+        "creator_name": "Atmospheric Oceanic and Planetary Physics, University of Oxford and Rutherford Appleton Laboratory",
+        "date_created": "See individual files for more details",
+        "geospatial_lat_max": 90.0,
+        "geospatial_lat_min": -90.0,
+        "geospatial_lon_max": 180.0,
+        "geospatial_lon_min": -180.0,
+        "history": "See individual files for more details\nKerchunk file created on 02/21/24",
+        "id": "See individual files for more details",
+        "inputfilelist": "See individual files for more details",
+        "institution": "Rutherford Appleton Laboratory",
+        "kerchunk_creation_date": "210224T162021",
+        "kerchunk_revision": 1,
+        "keywords": "satellite,observation,atmosphere",
+        "keywords_vocabulary": "NASA  Global  Change  Master  Directory  (GCMD)  Science  Keywords",
+        "lat": 180,
+        "license": "ESA CCI Data Policy: free and open access",
+        "lon": 360,
+        "naming authority": "uk.ac.ox",
+        "platform": "ERS-2",
+        "product_version": "See individual files for more details",
+        "project": "Climate Change Initiative - European Space Agency",
+        "projection": "equiractangular",
+        "references": "ftp://ftp.rsg.rl.ac.uk/aerosol_cci/Aerosol_cci_ORAC_ATBD_v2.0.pdf",
+        "resolution": "1x1 degree",
+        "sensor": "ATSR-2",
+        "source": "ATSR-2 L1b ver. STEP/1.4",
+        "standard_name_vocabulary": "NetCDF  Climate  and  Forecast  (CF)  Metadata  Convention  version  18",
+        "summary": "This dataset contains level-3C daily-mean aerosol properties products from satellite observations",
+        "time": 1,
+        "time_coverage_duration": "PT22H38M07S",
+        "time_coverage_end": "2003-06-22T12:33:04Z",
+        "time_coverage_resolution": "day",
+        "time_coverage_start": "1995-08-01T01:49:32Z",
+        "title": "ORAC aerosol daily level 3C product",
+        "tracking_id": "See individual files for more details"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "aerosol_type": {
+            "attrs": {
+                "flag_meanings": "A70 A71 A72 A73 A74 A75 A76 A77 A78 A79",
+                "flag_values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9
+                ],
+                "long_name": "aerosol type",
+                "units": "1",
+                "valid_range": [
+                    0,
+                    9
+                ]
+            },
+            "dims": [
+                "aerosol_type"
+            ],
+            "dtype": "int32",
+            "name": "aerosol_type"
+        },
+        "file_number": {
+            "attrs": {
+                "axis": "F",
+                "long_name": "file_number",
+                "standard_name": "file_number"
+            },
+            "dims": [
+                "file_number"
+            ],
+            "dtype": "int64",
+            "name": "file_number"
+        },
+        "latitude": {
+            "attrs": {
+                "axis": "Y",
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "axis": "X",
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "longitude"
+        },
+        "view": {
+            "attrs": {
+                "flag_meanings": "nadir forward",
+                "flag_values": [
+                    0,
+                    1
+                ],
+                "long_name": "Instrument view",
+                "units": "1",
+                "valid_range": [
+                    0,
+                    1
+                ]
+            },
+            "dims": [
+                "view"
+            ],
+            "dtype": "int32",
+            "name": "view"
+        }
+    },
+    "data_id": "19950801-20030622-ESACCI-L3C_AEROSOL-AER_PRODUCTS-ATSR2-ERS2-ORAC-DAILY-fv04.01_kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "AAOD550_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_interquartile_mean"
+        },
+        "AAOD550_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_lowerquartile"
+        },
+        "AAOD550_mean": {
+            "attrs": {
+                "long_name": "mean aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_mean"
+        },
+        "AAOD550_median": {
+            "attrs": {
+                "long_name": "median aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_median"
+        },
+        "AAOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_sdev"
+        },
+        "AAOD550_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol absorption optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_upperquartile"
+        },
+        "ANG550_870_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol Angstrom exponent between 550 and 870 nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_interquartile_mean"
+        },
+        "ANG550_870_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol Angstrom exponent between 550 and 870 nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_lowerquartile"
+        },
+        "ANG550_870_mean": {
+            "attrs": {
+                "long_name": "mean aerosol Angstrom exponent between 550 and 870 nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_mean"
+        },
+        "ANG550_870_median": {
+            "attrs": {
+                "long_name": "median aerosol Angstrom exponent between 550 and 870 nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_median"
+        },
+        "ANG550_870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol Angstrom exponent between 550 and 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_sdev"
+        },
+        "ANG550_870_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol Angstrom exponent between 550 and 870 nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    4.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_upperquartile"
+        },
+        "AOD1600_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_interquartile_mean"
+        },
+        "AOD1600_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_lowerquartile"
+        },
+        "AOD1600_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_mean"
+        },
+        "AOD1600_median": {
+            "attrs": {
+                "long_name": "median aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_median"
+        },
+        "AOD1600_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical thickness at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_sdev"
+        },
+        "AOD1600_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_upperquartile"
+        },
+        "AOD550_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_interquartile_mean"
+        },
+        "AOD550_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_lowerquartile"
+        },
+        "AOD550_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_mean"
+        },
+        "AOD550_median": {
+            "attrs": {
+                "long_name": "median aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_median"
+        },
+        "AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_sdev"
+        },
+        "AOD550_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_interquartile_mean"
+        },
+        "AOD550_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_lowerquartile"
+        },
+        "AOD550_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_mean"
+        },
+        "AOD550_uncertainty_median": {
+            "attrs": {
+                "long_name": "median uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_median"
+        },
+        "AOD550_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_sdev"
+        },
+        "AOD550_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_upperquartile"
+        },
+        "AOD550_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_upperquartile"
+        },
+        "AOD670_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_interquartile_mean"
+        },
+        "AOD670_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_lowerquartile"
+        },
+        "AOD670_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_mean"
+        },
+        "AOD670_median": {
+            "attrs": {
+                "long_name": "median aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_median"
+        },
+        "AOD670_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical thickness at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_sdev"
+        },
+        "AOD670_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_upperquartile"
+        },
+        "AOD870_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_interquartile_mean"
+        },
+        "AOD870_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_lowerquartile"
+        },
+        "AOD870_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_mean"
+        },
+        "AOD870_median": {
+            "attrs": {
+                "long_name": "median aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_median"
+        },
+        "AOD870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical thickness at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_sdev"
+        },
+        "AOD870_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_interquartile_mean"
+        },
+        "AOD870_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_lowerquartile"
+        },
+        "AOD870_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_mean"
+        },
+        "AOD870_uncertainty_median": {
+            "attrs": {
+                "long_name": "median uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_median"
+        },
+        "AOD870_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_sdev"
+        },
+        "AOD870_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_upperquartile"
+        },
+        "AOD870_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_upperquartile"
+        },
+        "D_AOD550_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_interquartile_mean"
+        },
+        "D_AOD550_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_lowerquartile"
+        },
+        "D_AOD550_mean": {
+            "attrs": {
+                "long_name": "mean dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_mean"
+        },
+        "D_AOD550_median": {
+            "attrs": {
+                "long_name": "median dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_median"
+        },
+        "D_AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_sdev"
+        },
+        "D_AOD550_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile dust aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_upperquartile"
+        },
+        "FM_AOD550_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_interquartile_mean"
+        },
+        "FM_AOD550_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_lowerquartile"
+        },
+        "FM_AOD550_mean": {
+            "attrs": {
+                "long_name": "mean fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_mean"
+        },
+        "FM_AOD550_median": {
+            "attrs": {
+                "long_name": "median fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_median"
+        },
+        "FM_AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_sdev"
+        },
+        "FM_AOD550_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile fine-mode aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.01186990737915
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_upperquartile"
+        },
+        "REFF_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_interquartile_mean"
+        },
+        "REFF_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_lowerquartile"
+        },
+        "REFF_mean": {
+            "attrs": {
+                "long_name": "mean aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_mean"
+        },
+        "REFF_median": {
+            "attrs": {
+                "long_name": "median aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_median"
+        },
+        "REFF_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_sdev"
+        },
+        "REFF_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_interquartile_mean"
+        },
+        "REFF_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_lowerquartile"
+        },
+        "REFF_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_mean"
+        },
+        "REFF_uncertainty_median": {
+            "attrs": {
+                "long_name": "median uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_median"
+        },
+        "REFF_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_sdev"
+        },
+        "REFF_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile uncertainty on aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_uncertainty_upperquartile"
+        },
+        "REFF_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile aerosol effective radius",
+                "units": "micron",
+                "valid_range": [
+                    0.009999999776482582,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "REFF_upperquartile"
+        },
+        "aerosol_type_count": {
+            "attrs": {
+                "long_name": "number of retrievals for each aerosol type",
+                "units": "1",
+                "valid_range": [
+                    0,
+                    200
+                ]
+            },
+            "chunks": [
+                1,
+                10,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "aerosol_type",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "aerosol_type_count"
+        },
+        "cloud_fraction_mean": {
+            "attrs": {
+                "long_name": "mean Cloud fraction",
+                "standard_name": "cloud_area_fraction",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "cloud_fraction_mean"
+        },
+        "fit_error_mean": {
+            "attrs": {
+                "long_name": "mean Cost function at solution",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    100000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "fit_error_mean"
+        },
+        "interquartile_count": {
+            "attrs": {
+                "long_name": "number of interquartile values",
+                "units": "1",
+                "valid_range": [
+                    1,
+                    200
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "interquartile_count"
+        },
+        "iterations_mean": {
+            "attrs": {
+                "long_name": "mean Retrieval iterations",
+                "units": "1",
+                "valid_range": [
+                    -1.0,
+                    24.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "iterations_mean"
+        },
+        "lon_boundary_upper": {
+            "attrs": {
+                "long_name": "longitude_grid_cell_upper_boundary",
+                "units": "degrees_east",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "chunks": [
+                360
+            ],
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "lon_boundary_upper"
+        },
+        "pixel_corner_latitude1": {
+            "attrs": {
+                "long_name": "latitude_grid_cell_lower_boundary",
+                "units": "degrees_north",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "chunks": [
+                180
+            ],
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "pixel_corner_latitude1"
+        },
+        "pixel_corner_latitude2": {
+            "attrs": {
+                "long_name": "latitude_grid_cell_upper_boundary",
+                "units": "degrees_north",
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "chunks": [
+                180
+            ],
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "pixel_corner_latitude2"
+        },
+        "pixel_corner_longitude1": {
+            "attrs": {
+                "long_name": "longitude_grid_cell_lower_boundary",
+                "units": "degrees_east",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "chunks": [
+                360
+            ],
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "pixel_corner_longitude1"
+        },
+        "pixel_count": {
+            "attrs": {
+                "long_name": "number of retrieval pixels in grid cell",
+                "units": "1",
+                "valid_range": [
+                    2,
+                    200
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "pixel_count"
+        },
+        "relative_azimuth_mean": {
+            "attrs": {
+                "long_name": "mean Relative Azimuth angle",
+                "units": "degrees",
+                "valid_range": [
+                    0.0,
+                    180.0
+                ]
+            },
+            "chunks": [
+                1,
+                2,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "view",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "relative_azimuth_mean"
+        },
+        "satellite_zenith_mean": {
+            "attrs": {
+                "long_name": "mean Satellite zenith angle",
+                "standard_name": "zenith_angle",
+                "units": "degrees",
+                "valid_range": [
+                    0.0,
+                    90.0
+                ]
+            },
+            "chunks": [
+                1,
+                2,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "view",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "satellite_zenith_mean"
+        },
+        "sun_zenith_mean": {
+            "attrs": {
+                "long_name": "mean Solar zenith angle",
+                "standard_name": "solar_zenith_angle",
+                "units": "degrees",
+                "valid_range": [
+                    0.0,
+                    90.0
+                ]
+            },
+            "chunks": [
+                1,
+                2,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "view",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "sun_zenith_mean"
+        },
+        "surface_reflectance1600_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_interquartile_mean"
+        },
+        "surface_reflectance1600_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_lowerquartile"
+        },
+        "surface_reflectance1600_mean": {
+            "attrs": {
+                "long_name": "mean surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_mean"
+        },
+        "surface_reflectance1600_median": {
+            "attrs": {
+                "long_name": "median surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_median"
+        },
+        "surface_reflectance1600_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_sdev"
+        },
+        "surface_reflectance1600_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_interquartile_mean"
+        },
+        "surface_reflectance1600_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_lowerquartile"
+        },
+        "surface_reflectance1600_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_mean"
+        },
+        "surface_reflectance1600_uncertainty_median": {
+            "attrs": {
+                "long_name": "median Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_median"
+        },
+        "surface_reflectance1600_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_sdev"
+        },
+        "surface_reflectance1600_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile Uncertainty on surface reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_uncertainty_upperquartile"
+        },
+        "surface_reflectance1600_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile surface bihemispherical reflectance at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_upperquartile"
+        },
+        "surface_reflectance550_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_interquartile_mean"
+        },
+        "surface_reflectance550_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_lowerquartile"
+        },
+        "surface_reflectance550_mean": {
+            "attrs": {
+                "long_name": "mean surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_mean"
+        },
+        "surface_reflectance550_median": {
+            "attrs": {
+                "long_name": "median surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_median"
+        },
+        "surface_reflectance550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_sdev"
+        },
+        "surface_reflectance550_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_interquartile_mean"
+        },
+        "surface_reflectance550_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_lowerquartile"
+        },
+        "surface_reflectance550_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_mean"
+        },
+        "surface_reflectance550_uncertainty_median": {
+            "attrs": {
+                "long_name": "median Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_median"
+        },
+        "surface_reflectance550_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_sdev"
+        },
+        "surface_reflectance550_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile Uncertainty on surface reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_uncertainty_upperquartile"
+        },
+        "surface_reflectance550_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile surface bihemispherical reflectance at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_upperquartile"
+        },
+        "surface_reflectance670_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_interquartile_mean"
+        },
+        "surface_reflectance670_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_lowerquartile"
+        },
+        "surface_reflectance670_mean": {
+            "attrs": {
+                "long_name": "mean surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_mean"
+        },
+        "surface_reflectance670_median": {
+            "attrs": {
+                "long_name": "median surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_median"
+        },
+        "surface_reflectance670_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_sdev"
+        },
+        "surface_reflectance670_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_interquartile_mean"
+        },
+        "surface_reflectance670_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_lowerquartile"
+        },
+        "surface_reflectance670_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_mean"
+        },
+        "surface_reflectance670_uncertainty_median": {
+            "attrs": {
+                "long_name": "median Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_median"
+        },
+        "surface_reflectance670_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_sdev"
+        },
+        "surface_reflectance670_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile Uncertainty on surface reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_uncertainty_upperquartile"
+        },
+        "surface_reflectance670_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile surface bihemispherical reflectance at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_upperquartile"
+        },
+        "surface_reflectance870_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_interquartile_mean"
+        },
+        "surface_reflectance870_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_lowerquartile"
+        },
+        "surface_reflectance870_mean": {
+            "attrs": {
+                "long_name": "mean surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_mean"
+        },
+        "surface_reflectance870_median": {
+            "attrs": {
+                "long_name": "median surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_median"
+        },
+        "surface_reflectance870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_sdev"
+        },
+        "surface_reflectance870_uncertainty_interquartile_mean": {
+            "attrs": {
+                "long_name": "inter-quartile mean Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_interquartile_mean"
+        },
+        "surface_reflectance870_uncertainty_lowerquartile": {
+            "attrs": {
+                "long_name": "lower quartile Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_lowerquartile"
+        },
+        "surface_reflectance870_uncertainty_mean": {
+            "attrs": {
+                "long_name": "mean Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_mean"
+        },
+        "surface_reflectance870_uncertainty_median": {
+            "attrs": {
+                "long_name": "median Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_median"
+        },
+        "surface_reflectance870_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_sdev"
+        },
+        "surface_reflectance870_uncertainty_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile Uncertainty on surface reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_uncertainty_upperquartile"
+        },
+        "surface_reflectance870_upperquartile": {
+            "attrs": {
+                "long_name": "upper quartile surface bihemispherical reflectance at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_upperquartile"
+        },
+        "surface_type_number_mean": {
+            "attrs": {
+                "long_name": "mean Land / sea flag",
+                "standard_name": "land_area_fraction",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_type_number_mean"
+        },
+        "time_mean": {
+            "attrs": {
+                "info": "Seconds since 1970/01/01 00:00:00 UTC",
+                "long_name": "mean TAI70 time",
+                "standard_name": "time",
+                "units": "seconds",
+                "valid_range": [
+                    1,
+                    2147483647
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "int64",
+            "name": "time_mean"
+        }
+    },
+    "dims": {
+        "aerosol_type": 10,
+        "file_number": 2025,
+        "latitude": 180,
+        "longitude": 360,
+        "view": 2
+    },
+    "spatial_res": 1.0,
+    "time_range": [
+        "1995-08-01",
+        "2003-06-22"
+    ]
+}

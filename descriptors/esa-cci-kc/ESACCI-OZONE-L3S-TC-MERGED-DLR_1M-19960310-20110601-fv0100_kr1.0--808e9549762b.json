@@ -1,0 +1,206 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.5",
+        "L2_version": "GODFIT v3.0 - BIRA-IASB - Ozone_CCI",
+        "cdm_data_type": "Grid",
+        "comment": "Product generated at DLR as part of the ESA O3 CCI project.",
+        "creator_email": "Diego.Loyola@dlr.de",
+        "creator_name": "Diego Loyola",
+        "creator_url": "http://atmos.eoc.dlr.de/gome/gto-ecv.html",
+        "date_created": "",
+        "geospatial_lat_max": "+90",
+        "geospatial_lat_min": "-90",
+        "geospatial_lat_resolution": "1.0",
+        "geospatial_lat_units": "degrees_north",
+        "geospatial_lon_max": "360",
+        "geospatial_lon_min": "0",
+        "geospatial_lon_resolution": "1.0",
+        "geospatial_lon_units": "degrees_east",
+        "geospatial_vertical_max": "80000",
+        "geospatial_vertical_min": "0",
+        "history": "Processing #1 of CCI total ozone columns\nKerchunk file created on 02/27/24",
+        "id": "",
+        "institution": "Deutsches Zentrum fuer Luft- und Raumfahrt (DLR)",
+        "kerchunk_creation_date": "270224T211357",
+        "kerchunk_revision": 1,
+        "keywords": "ozone, total column, GOME, SCIAMACHY, GOME-2, GTO-ECV, level-3, satellite",
+        "keywords_vocabulary": "NASA  Global  Change  Master  Directory  (GCMD)  Science  Keywords",
+        "license": "ESA CCI Data Policy: free and open access",
+        "naming_authority": "DLR",
+        "platform": "",
+        "product_version": "fv0100",
+        "project": "Climate Change Initiative - European Space Agency",
+        "references": "GTO-ECV reference: Loyola et al., Global long-term monitoring of the ozone layer - a prerequisite for predictions, International Journal of Remote Sensing, vol. 30, no. 15, pp. 4295-4318, 2009.",
+        "sensor": "",
+        "source": "UCAS v3.0 - Ozone_CCI",
+        "spatial_resolution": "",
+        "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Metadata Convention version 21, 12 January 2013",
+        "summary": "L3 total ozone columns merged using the algorithm GTO-ECV as part of the ESA Ozone CCI",
+        "time_coverage_duration": "P1M",
+        "time_coverage_end": "2011-06-30",
+        "time_coverage_list": "See individual files for details",
+        "time_coverage_resolution": "P1D",
+        "time_coverage_start": "1996-03-10",
+        "title": "NetCDF CF file providing L3 total ozone satellite observations",
+        "tracking_id": ""
+    },
+    "bbox": [
+        0.0,
+        -90.0,
+        360.0,
+        90.0
+    ],
+    "coords": {
+        "file_number": {
+            "attrs": {
+                "axis": "F",
+                "long_name": "file_number",
+                "standard_name": "file_number"
+            },
+            "dims": [
+                "file_number"
+            ],
+            "dtype": "int64",
+            "name": "file_number"
+        },
+        "latitude": {
+            "attrs": {
+                "long_name": "Latitude of the grid center",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float64",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "long_name": "Longitude of the grid center",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_range": [
+                    0.0,
+                    360.0
+                ]
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "longitude"
+        }
+    },
+    "data_id": "ESACCI-OZONE-L3S-TC-MERGED-DLR_1M-19960310-20110601-fv0100_kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "atmosphere_mole_content_of_ozone": {
+            "attrs": {
+                "ancillary_variables": "atmosphere_mole_content_of_ozone_standard_deviation atmosphere_mole_content_of_ozone_standard_error atmosphere_mole_content_of_ozone_number_of_observations",
+                "long_name": "Mean Total Ozone Column in Dobson Units",
+                "standard_name": "atmosphere_mole_content_of_ozone",
+                "units": "DU",
+                "valid_range": [
+                    50.0,
+                    650.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "atmosphere_mole_content_of_ozone"
+        },
+        "atmosphere_mole_content_of_ozone_number_of_observations": {
+            "attrs": {
+                "long_name": "The number of measurements use to derive the Mean Total Ozone Column in Dobson Units",
+                "standard_name": "atmosphere_mole_content_of_ozone_number_of_observations",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1000.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "atmosphere_mole_content_of_ozone_number_of_observations"
+        },
+        "atmosphere_mole_content_of_ozone_standard_deviation": {
+            "attrs": {
+                "long_name": "Standard Deviation of the Mean Total Ozone Column in Dobson Units",
+                "standard_name": "atmosphere_mole_content_of_ozone_standard_deviation",
+                "units": "DU",
+                "valid_range": [
+                    0.0,
+                    200.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "atmosphere_mole_content_of_ozone_standard_deviation"
+        },
+        "atmosphere_mole_content_of_ozone_standard_error": {
+            "attrs": {
+                "long_name": "Standard Error of the Mean Total Ozone Column in Dobson Units",
+                "standard_name": "atmosphere_mole_content_of_ozone_standard_error",
+                "units": "DU",
+                "valid_range": [
+                    0.0,
+                    100.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "atmosphere_mole_content_of_ozone_standard_error"
+        }
+    },
+    "dims": {
+        "file_number": 185,
+        "latitude": 180,
+        "longitude": 360
+    },
+    "spatial_res": 1.0,
+    "time_range": [
+        "1996-03-10",
+        "2011-06-30"
+    ]
+}

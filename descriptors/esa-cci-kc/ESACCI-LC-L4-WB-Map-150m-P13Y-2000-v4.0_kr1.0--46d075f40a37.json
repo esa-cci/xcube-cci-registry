@@ -1,0 +1,122 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.6",
+        "TileSize": "2048:2048",
+        "cdm_data_type": "grid",
+        "comment": " ",
+        "contact": "landcover-cci@uclouvain.be",
+        "creator_email": "landcover-cci@uclouvain.be",
+        "creator_name": "ESA 2015 - UCLouvain and Gamma-RS",
+        "creator_url": "http://www.uclouvain.be/",
+        "date_created": "20151223T184247Z",
+        "geospatial_lat_max": "90.0",
+        "geospatial_lat_min": "-89.999985",
+        "geospatial_lat_resolution": "0.001389",
+        "geospatial_lat_units": "degrees_north",
+        "geospatial_lon_max": "179.99997",
+        "geospatial_lon_min": "-180.0",
+        "geospatial_lon_resolution": "0.001389",
+        "geospatial_lon_units": "degrees_east",
+        "history": "lc-wb-classification-1.0,lc-user-tools-3.10",
+        "id": "ESACCI-LC-L4-WB-Map-150m-P13Y-2000-v4.0",
+        "institution": "Universite catholique de Louvain",
+        "keywords": "land cover classification,satellite,observation",
+        "keywords_vocabulary": "NASA Global Change Master Directory (GCMD) Science Keywords",
+        "license": "ESA CCI Data Policy: free and open access",
+        "naming_authority": "org.esa-cci",
+        "product_version": "4.0",
+        "project": "Climate Change Initiative - European Space Agency",
+        "references": "http://www.esa-landcover-cci.org/",
+        "source": "ASAR",
+        "spatial_resolution": "150m",
+        "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Standard Names version 21",
+        "summary": "This dataset contains the global ESA CCI land cover water bodies map derived from satellite data.",
+        "time_coverage_duration": "P13Y",
+        "time_coverage_end": "2012-12-31",
+        "time_coverage_resolution": "P13Y",
+        "time_coverage_start": "2000-01-01",
+        "title": "ESA CCI Land Cover Water Bodies Map",
+        "tracking_id": "e901f5a1-6e09-4997-a258-dc480272a0e0",
+        "type": "ESACCI-LC-L4-WB-Map-150m-P13Y"
+    },
+    "bbox": [
+        -179.99999254008935,
+        -89.99998491069547,
+        179.9999772813003,
+        90.00000016948454
+    ],
+    "coords": {
+        "lat": {
+            "attrs": {
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_max": 89.99930572509766,
+                "valid_min": -89.9992904663086
+            },
+            "dims": [
+                "lat"
+            ],
+            "dtype": "float32",
+            "name": "lat"
+        },
+        "lon": {
+            "attrs": {
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_max": 179.99928283691406,
+                "valid_min": -179.99929809570312
+            },
+            "dims": [
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "lon"
+        }
+    },
+    "data_id": "ESACCI-LC-L4-WB-Map-150m-P13Y-2000-v4.0_kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "crs": {
+            "attrs": {
+                "i2m": "0.0013888888,0.0,0.0,-0.0013888888,-180.0,90.0",
+                "wkt": "GEOGCS[\"WGS 84\", \n  DATUM[\"World Geodetic System 1984\", \n    SPHEROID[\"WGS 84\", 6378137.0, 298.257223563, AUTHORITY[\"EPSG\",\"7030\"]], \n    AUTHORITY[\"EPSG\",\"6326\"]], \n  PRIMEM[\"Greenwich\", 0.0, AUTHORITY[\"EPSG\",\"8901\"]], \n  UNIT[\"degree\", 0.017453292519943295], \n  AXIS[\"Geodetic longitude\", EAST], \n  AXIS[\"Geodetic latitude\", NORTH], \n  AUTHORITY[\"EPSG\",\"4326\"]]"
+            },
+            "dims": [],
+            "dtype": "float64",
+            "name": "crs"
+        },
+        "wb_class": {
+            "attrs": {
+                "flag_meanings": "terrestrial water",
+                "flag_values": [
+                    1,
+                    2
+                ],
+                "long_name": "terrestrial or water pixel classification",
+                "standard_name": "land_cover_lccs",
+                "valid_max": 2,
+                "valid_min": 1
+            },
+            "chunks": [
+                2048,
+                2048
+            ],
+            "dims": [
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "wb_class"
+        }
+    },
+    "dims": {
+        "lat": 129600,
+        "lon": 259200
+    },
+    "time_range": [
+        "2000-01-01",
+        "2012-12-31"
+    ]
+}

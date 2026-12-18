@@ -1,0 +1,1245 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.6",
+        "cdm_data_type": "grid",
+        "creator_email": "p.r.j.north@swansea.ac.uk, a.heckel@swansea.ac.uk",
+        "creator_name": "Swansea University",
+        "creator_url": "http://www.swan.ac.uk/staff/academic/environmentsociety/geography/northpeter/",
+        "date_created": "See individual files for more details",
+        "geospatial_lat_max": "90.0",
+        "geospatial_lat_min": "-90.0",
+        "geospatial_lat_resolution": "1.0",
+        "geospatial_lat_units": "degrees_north",
+        "geospatial_lon_max": "180.0",
+        "geospatial_lon_min": "-180.0",
+        "geospatial_lon_resolution": "1.0",
+        "geospatial_lon_units": "degrees_east",
+        "history": "Level 3 product from Swansea algorithm\nKerchunk file created on 02/21/24",
+        "id": "See individual files for more details",
+        "inputfilelist": "See individual files for more details",
+        "kerchunk_creation_date": "210224T161945",
+        "kerchunk_revision": 1,
+        "keywords": "satellite,observation,atmosphere",
+        "keywords_vocabulary": "NASA Global Change Master Directory (GCMD) Science Keywords",
+        "lat": 180,
+        "license": "ESA CCI Data Policy: free and open access",
+        "lon": 360,
+        "naming_authority": "uk.ac.su.aatsraerosol",
+        "platform": "ENVISAT",
+        "product_version": "4.3",
+        "project": "Climate Change Initiative - European Space Agency",
+        "projection": "equirectangular",
+        "references": "http://www.esa-aerosol-cci.org",
+        "resolution": "1x1 degrees",
+        "sensor": "AATSR",
+        "source": "ATS_TOA_1P, V6.05",
+        "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Metadata Convention version 18",
+        "summary": "This dataset contains the level-3 daily mean aerosol properties products from AATSR satellite observations. Data are processed by Swansea algorithm",
+        "time": "1",
+        "time_coverage_end": "2012-04-08T09:52:27Z",
+        "time_coverage_start": "2002-05-20T10:15:05Z",
+        "title": "AARDVARC CCI aerosol product level 3",
+        "tracking_id": "See individual files for more details"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "file_number": {
+            "attrs": {
+                "axis": "F",
+                "long_name": "file_number",
+                "standard_name": "file_number"
+            },
+            "dims": [
+                "file_number"
+            ],
+            "dtype": "int64",
+            "name": "file_number"
+        },
+        "latitude": {
+            "attrs": {
+                "axis": "Y",
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "axis": "X",
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "longitude"
+        }
+    },
+    "data_id": "200205-201204-ESACCI-L3C_AEROSOL-AER_PRODUCTS-AATSR_ENVISAT-SU_MONTHLY-v4.3_kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "AAOD550_mean": {
+            "attrs": {
+                "long_name": "absorbing AOD",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_mean"
+        },
+        "AAOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation absorbing AOD",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AAOD550_sdev"
+        },
+        "ANG550_870_mean": {
+            "attrs": {
+                "long_name": "angstrom exponent computed on AOD550nm and AOD870nm",
+                "standard_name": "angstrom_exponent_of_ambient_aerosol_in_air",
+                "units": "1",
+                "valid_range": [
+                    -5.0,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_mean"
+        },
+        "ANG550_870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation angstrom exponent computed on AOD550nm and AOD870nm",
+                "units": "1",
+                "valid_range": [
+                    -5.0,
+                    5.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550_870_sdev"
+        },
+        "AOD1600_mean": {
+            "attrs": {
+                "long_name": "aerosol optical thickness at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_mean"
+        },
+        "AOD1600_sdev": {
+            "attrs": {
+                "long_name": "standard deviation aerosol optical thickness at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_sdev"
+        },
+        "AOD1600_uncertainty": {
+            "attrs": {
+                "long_name": "propagated L2 uncertainty in aerosol optical thickness at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_uncertainty"
+        },
+        "AOD1600_uncertainty_max": {
+            "attrs": {
+                "long_name": "maximum L2 uncertainty on AOT at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_uncertainty_max"
+        },
+        "AOD1600_uncertainty_mean": {
+            "attrs": {
+                "long_name": "Mean of L2 uncertainty on AOT at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_uncertainty_mean"
+        },
+        "AOD1600_uncertainty_min": {
+            "attrs": {
+                "long_name": "minimum L2 uncertainty on AOT at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_uncertainty_min"
+        },
+        "AOD1600_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of L2 uncertainty on AOT at 1600 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_uncertainty_sdev"
+        },
+        "AOD550_mean": {
+            "attrs": {
+                "long_name": "aerosol optical thickness at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_mean"
+        },
+        "AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_sdev"
+        },
+        "AOD550_uncertainty": {
+            "attrs": {
+                "long_name": "propagated L2 uncertainty in aerosol optical thickness at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty"
+        },
+        "AOD550_uncertainty_max": {
+            "attrs": {
+                "long_name": "maximum L2 uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_max"
+        },
+        "AOD550_uncertainty_mean": {
+            "attrs": {
+                "long_name": "Mean of L2 uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_mean"
+        },
+        "AOD550_uncertainty_min": {
+            "attrs": {
+                "long_name": "minimum L2 uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_min"
+        },
+        "AOD550_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of L2 Uncertainty on AOT at 550 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_sdev"
+        },
+        "AOD670_mean": {
+            "attrs": {
+                "long_name": "aerosol optical thickness at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_mean"
+        },
+        "AOD670_sdev": {
+            "attrs": {
+                "long_name": "standard deviation aerosol optical thickness at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_sdev"
+        },
+        "AOD670_uncertainty": {
+            "attrs": {
+                "long_name": "propagated L2 uncertainty in aerosol optical thickness at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_uncertainty"
+        },
+        "AOD670_uncertainty_max": {
+            "attrs": {
+                "long_name": "maximum L2 Uncertainty on AOT at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_uncertainty_max"
+        },
+        "AOD670_uncertainty_mean": {
+            "attrs": {
+                "long_name": "Mean of L2 Uncertainty on AOT at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_uncertainty_mean"
+        },
+        "AOD670_uncertainty_min": {
+            "attrs": {
+                "long_name": "minimum L2 Uncertainty on AOT at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_uncertainty_min"
+        },
+        "AOD670_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of L2 Uncertainty on AOT at 670 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_uncertainty_sdev"
+        },
+        "AOD870_mean": {
+            "attrs": {
+                "long_name": "aerosol optical thickness at 870 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_mean"
+        },
+        "AOD870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation aerosol optical thickness at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_sdev"
+        },
+        "AOD870_uncertainty": {
+            "attrs": {
+                "long_name": "propagated L2 uncertainty aerosol optical thickness at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty"
+        },
+        "AOD870_uncertainty_max": {
+            "attrs": {
+                "long_name": "maximum L2 uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_max"
+        },
+        "AOD870_uncertainty_mean": {
+            "attrs": {
+                "long_name": "Mean of L2 uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_mean"
+        },
+        "AOD870_uncertainty_min": {
+            "attrs": {
+                "long_name": "minimum L2 uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_min"
+        },
+        "AOD870_uncertainty_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of L2 uncertainty on AOT at 870 nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    10.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD870_uncertainty_sdev"
+        },
+        "D_AOD550_mean": {
+            "attrs": {
+                "long_name": "non-spherical dust AOD",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_mean"
+        },
+        "D_AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation non-spherical dust AOD",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "D_AOD550_sdev"
+        },
+        "FM_AOD550_mean": {
+            "attrs": {
+                "long_name": "fine mode AOD",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_mean"
+        },
+        "FM_AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation fine mode AOD",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_sdev"
+        },
+        "SSA550_mean": {
+            "attrs": {
+                "long_name": "single scattering albedo at 550nm",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "SSA550_mean"
+        },
+        "SSA550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of SSA",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    2.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "SSA550_sdev"
+        },
+        "cloud_fraction_mean": {
+            "attrs": {
+                "long_name": "mean fraction of cloud flagged pixels in 10km bin",
+                "standard_name": "cloud_area_fraction",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "cloud_fraction_mean"
+        },
+        "cloud_fraction_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean fraction of cloud flagged pixels in 10km bin",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "cloud_fraction_sdev"
+        },
+        "pixel_count": {
+            "attrs": {
+                "long_name": "number of retrieval pixels in grid cell",
+                "units": "1",
+                "valid_range": [
+                    1,
+                    1000
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float64",
+            "name": "pixel_count"
+        },
+        "surface_reflectance1600_mean": {
+            "attrs": {
+                "long_name": "mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_mean"
+        },
+        "surface_reflectance1600_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance1600_sdev"
+        },
+        "surface_reflectance550_mean": {
+            "attrs": {
+                "long_name": "mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_mean"
+        },
+        "surface_reflectance550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance550_sdev"
+        },
+        "surface_reflectance670_mean": {
+            "attrs": {
+                "long_name": "mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_mean"
+        },
+        "surface_reflectance670_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance670_sdev"
+        },
+        "surface_reflectance870_mean": {
+            "attrs": {
+                "long_name": "mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_mean"
+        },
+        "surface_reflectance870_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean bidirectional surface reflectance (nadir)",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_reflectance870_sdev"
+        },
+        "surface_type_number_mean": {
+            "attrs": {
+                "long_name": "mean land fraction",
+                "standard_name": "land_area_fraction",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_type_number_mean"
+        },
+        "surface_type_number_sdev": {
+            "attrs": {
+                "long_name": "standard deviation mean land fraction",
+                "standard_name": "land_area_fraction",
+                "units": "1",
+                "valid_range": [
+                    0.0,
+                    1.0
+                ]
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_type_number_sdev"
+        }
+    },
+    "dims": {
+        "file_number": 120,
+        "latitude": 180,
+        "longitude": 360
+    },
+    "spatial_res": 1.0,
+    "time_range": [
+        "2002-05-20",
+        "2012-04-08"
+    ]
+}

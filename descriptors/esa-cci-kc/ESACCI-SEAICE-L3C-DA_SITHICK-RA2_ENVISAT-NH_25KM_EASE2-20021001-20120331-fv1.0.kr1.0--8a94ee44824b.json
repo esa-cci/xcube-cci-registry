@@ -1,0 +1,496 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.8",
+        "aggregation": "padocc",
+        "cdm_data_type": "Grid",
+        "comment": "Northern hemisphere sea ice thickness coverage is limited to the winter month between October and April due to negative effect of surface melt on the retrieval of freeboard. Please consult the Product User Guide (PUG) for more information.",
+        "contact_email": "rori@norceresearch.no",
+        "contributor_name": "Robert Ricker, Marion Bocquet",
+        "contributor_role": "Principal Investigator, Author",
+        "creator_name": "NORCE Norwegian Research Centre",
+        "creator_type": "institution",
+        "creator_url": "https://www.norceresearch.no",
+        "date_created": "See individual files for more details",
+        "doi": "None",
+        "format_version": "CCI Data Standards v2.3",
+        "geospatial_bounds_crs": "EPSG:6931",
+        "geospatial_lat_max": 89.84173116872492,
+        "geospatial_lat_min": 16.623926693003686,
+        "geospatial_lon_max": 179.867063395126,
+        "geospatial_lon_min": -179.867063395126,
+        "geospatial_vertical_max": "0.0",
+        "geospatial_vertical_min": "0.0",
+        "history": "See individual files for more details",
+        "id": "See individual files for more details",
+        "institution": "NORCE Norwegian Research Centre",
+        "keywords": "Earth Science > Cryosphere > Sea Ice > Ice Depth/Thickness, Earth Science > Oceans > Sea Ice > Ice Depth/Thickness, Earth Science > Climate Indicators > Cryospheric Indicators > Ice Depth/Thickness",
+        "keywords_vocabulary": "GCMD Science Keywords",
+        "license": "ESA CCI Data Policy: free and open access",
+        "platform": "ENVISAT",
+        "processing_level": "Level-3 Collated (l3c)",
+        "product_version": "1.0",
+        "production_date": "See individual files for more details",
+        "project": "Climate Change Initiative - European Space Agency",
+        "references": "Ricker, R., Lavergne, T., Hendricks, S., Paul, S., Down, E., Killie, M. A., and Bocquet, M.: Drift-aware sea ice thickness maps from satellite remote sensing, EGUsphere [preprint], https://doi.org/10.5194/egusphere-2025-359, 2025.",
+        "sensor": "RA2",
+        "source": "osi430b, osi405, ESA-CCI L2P-SIT v3.0",
+        "spatial_resolution": "25km grid spacing",
+        "standard_name_vocabulary": "CF Standard Name Table v77",
+        "summary": "Drift-aware sea ice thickness using low resolution sea ice drift, sea ice concentration, and sea ice thickness along track data (trajectories)",
+        "time_coverage_duration": "P16D",
+        "time_coverage_end": "2012-03-31T00:00:00Z",
+        "time_coverage_resolution": "P1D",
+        "time_coverage_start": "2002-10-01T00:00:00Z",
+        "title": "ESA Climate Change Initiative Sea Ice: Northern Hemisphere Drift-Aware Sea Ice Thickness"
+    },
+    "bbox": [
+        -5400000.0,
+        -5400000.0,
+        5400000.0,
+        5400000.0
+    ],
+    "coords": {
+        "hist_bins": {
+            "attrs": {
+                "long_name": "histogram bin centers",
+                "units": "m"
+            },
+            "dims": [
+                "hist_bins"
+            ],
+            "dtype": "float64",
+            "name": "hist_bins"
+        },
+        "latitude": {
+            "attrs": {
+                "long_name": "latitude of grid cell center",
+                "standard_name": "latitude",
+                "units": "degrees_north"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "long_name": "longitude of grid cell center",
+                "standard_name": "longitude",
+                "units": "degrees_east"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "longitude"
+        },
+        "time": {
+            "attrs": {
+                "axis": "T",
+                "bounds": "time_bnds",
+                "long_name": "time",
+                "standard_name": "time"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "datetime64[ns]",
+            "name": "time"
+        },
+        "xc": {
+            "attrs": {
+                "long_name": "x coordinate of projection (eastings)",
+                "standard_name": "projection_x_coordinate",
+                "units": "m"
+            },
+            "dims": [
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "xc"
+        },
+        "yc": {
+            "attrs": {
+                "long_name": "y coordinate of projection (northings)",
+                "standard_name": "projection_y_coordinate",
+                "units": "m"
+            },
+            "dims": [
+                "yc"
+            ],
+            "dtype": "float64",
+            "name": "yc"
+        }
+    },
+    "data_id": "ESACCI-SEAICE-L3C-DA_SITHICK-RA2_ENVISAT-NH_25KM_EASE2-20021001-20120331-fv1.0.kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "crs": {
+            "attrs": {
+                "false_easting": 0.0,
+                "false_northing": 0.0,
+                "grid_mapping_name": "lambert_azimuthal_equal_area",
+                "latitude_of_projection_origin": 90.0,
+                "long_name": "NSIDC EASE-Grid 2.0 North",
+                "longitude_of_prime_meridian": 0.0,
+                "longitude_of_projection_origin": 0.0,
+                "proj4_string": "+proj=laea +lat_0=90 +lon_0=0 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs +type=crs"
+            },
+            "dims": [],
+            "dtype": "float64",
+            "name": "crs"
+        },
+        "dist_acquisition": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "distance between target day and day of data acquisition location",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "dist_acquisition"
+        },
+        "region_code": {
+            "attrs": {
+                "comment": " ",
+                "flag_meanings": "undefined_region central_arctic beaufort_sea chukchi_sea east_siberian_sea laptev_sea kara_sea barents_sea east_greenland_sea baffin_bay_and_davis_strait gulf_of_st_lawrence hudson_bay canadian_archipelago bering_sea sea_of_okhotsk sea_of_japan bohai_sea baltic_sea gulf_of_alaska",
+                "flag_values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8,
+                    9,
+                    10,
+                    11,
+                    12,
+                    13,
+                    14,
+                    15,
+                    16,
+                    17,
+                    18
+                ],
+                "grid_mapping": "crs",
+                "long_name": "NSIDC region mask v2",
+                "units": "1"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "int8",
+            "name": "region_code"
+        },
+        "sea_ice_concentration": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "sea ice concentration",
+                "standard_name": "sea_ice_area_fraction",
+                "units": "percent"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_concentration"
+        },
+        "sea_ice_thickness": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "sea ice thickness",
+                "standard_name": "sea_ice_thickness",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness"
+        },
+        "sea_ice_thickness_drift_unc": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "sea ice thickness uncertainty associated with the ice drift correction",
+                "standard_name": "sea_ice_thickness standard_error",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_drift_unc"
+        },
+        "sea_ice_thickness_growth": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "rate of change in sea ice thickness per day",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_growth"
+        },
+        "sea_ice_thickness_growth_interpolated": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "interpolated rate of change in sea ice thickness per day",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_growth_interpolated"
+        },
+        "sea_ice_thickness_growth_unc": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "sea ice thickness uncertainty associated with the rate of change in sea ice thickness per day",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_growth_unc"
+        },
+        "sea_ice_thickness_hist": {
+            "attrs": {
+                "comment": "grid cells contain the absolute counts for each bin",
+                "grid_mapping": "crs",
+                "long_name": "Counts per thickness class for classes between 0 m and 10 m with 0.25m bin size",
+                "units": "1"
+            },
+            "chunks": [
+                1,
+                216,
+                216,
+                20
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc",
+                "hist_bins"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_hist"
+        },
+        "sea_ice_thickness_l2_unc": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "sea ice thickness uncertainty associated with the level2 product",
+                "standard_name": "sea_ice_thickness standard_error",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_l2_unc"
+        },
+        "sea_ice_thickness_std": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "standard deviation of sea ice thickness estimates within parcel",
+                "standard_name": "sea_ice_thickness",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_std"
+        },
+        "sea_ice_thickness_total_unc": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "combined sea ice thickness uncertainty",
+                "standard_name": "sea_ice_thickness standard_error",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "sea_ice_thickness_total_unc"
+        },
+        "snow_depth": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "thickness of the snow layer",
+                "standard_name": "surface_snow_thickness_where_sea_ice",
+                "units": "m"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "snow_depth"
+        },
+        "time_bnds": {
+            "attrs": {
+                "long_name": "time bounds"
+            },
+            "chunks": [
+                1,
+                2
+            ],
+            "dims": [
+                "time",
+                "nv"
+            ],
+            "dtype": "datetime64[ns]",
+            "name": "time_bnds"
+        },
+        "time_offset_acquisition": {
+            "attrs": {
+                "comment": " ",
+                "grid_mapping": "crs",
+                "long_name": "time since data acquisition",
+                "units": "days"
+            },
+            "chunks": [
+                1,
+                432,
+                432
+            ],
+            "dims": [
+                "time",
+                "yc",
+                "xc"
+            ],
+            "dtype": "float64",
+            "name": "time_offset_acquisition"
+        }
+    },
+    "dims": {
+        "hist_bins": 40,
+        "nv": 2,
+        "time": 2424,
+        "xc": 432,
+        "yc": 432
+    },
+    "time_range": [
+        "2002-10-01",
+        "1970-01-01"
+    ]
+}

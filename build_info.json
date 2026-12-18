@@ -1,40 +1,40 @@
 {
-  "builder": {
-    "name": "xcube-cci-metadata-builder",
-    "version": "0.1.0"
-  },
-  "counts": {
-    "descriptors": 906,
-    "registry_datasets": 668,
-    "registry_representations": 924,
-    "states_dataset": 589,
-    "states_datatree": 19,
-    "states_geodataframe": 49,
-    "states_vectordatacube": 37
-  },
-  "generated_at": "2026-07-17T11:29:43Z",
-  "outputs": {
-    "descriptors": "descriptors/",
-    "registry": "registry.json",
-    "states": {
-      "dataset": "states/dataset_states.json",
-      "datatree": "states/datatree_states.json",
-      "geodataframe": "states/geodataframe_states.json",
-      "vectordatacube": "states/vectordatacube_states.json"
+    "builder": {
+        "name": "xcube-cci-metadata-builder",
+        "version": "0.1.1"
+    },
+    "counts": {
+        "descriptors": 1023,
+        "registry_datasets": 765,
+        "registry_representations": 1044,
+        "states_dataset": 696,
+        "states_datatree": 19,
+        "states_geodataframe": 49,
+        "states_vectordatacube": 62
+    },
+    "generated_at": "2026-12-18T10:48:38Z",
+    "outputs": {
+        "descriptors": "descriptors/",
+        "registry": "registry.json",
+        "states": {
+            "dataset": "states/dataset_states.json",
+            "datatree": "states/datatree_states.json",
+            "geodataframe": "states/geodataframe_states.json",
+            "vectordatacube": "states/vectordatacube_states.json"
+        }
+    },
+    "source": {
+        "normalize_data": true,
+        "store_ids": [
+            "esa-cci",
+            "esa-cci-kc",
+            "esa-cci-zarr"
+        ]
+    },
+    "xcube": {
+        "version": "1.13.3"
+    },
+    "xcube_cci": {
+        "version": "0.14.3"
     }
-  },
-  "source": {
-    "normalize_data": true,
-    "store_ids": [
-      "esa-cci",
-      "esa-cci-kc",
-      "esa-cci-zarr"
-    ]
-  },
-  "xcube": {
-    "version": "1.13.3"
-  },
-  "xcube_cci": {
-    "version": "0.14.1"
-  }
 }

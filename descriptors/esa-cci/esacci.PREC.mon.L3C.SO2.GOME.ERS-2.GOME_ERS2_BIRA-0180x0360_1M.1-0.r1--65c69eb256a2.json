@@ -1,0 +1,1447 @@
+{
+    "attrs": {
+        "abstract": "The Sulfur Dioxide (SO2) Climate Data Record (CDR) product is a Level 3 SO2 product developed by using satellite data from the Global Ozone Monitoring Experiment (GOME) instrument (on European Remote-sensing Satellite - 2 (ERS-2)) as part of the ESA Climate Change Initiative (CCI) Precursors for Aerosols and Ozone project.\n\nThis dataset provides gridded SO2 column densities of monthly 1\u00b0x 1\u00b0 resolution grids from April 1996 to June 2003. The L3 product is based on the Level 2 SO2 product created for the Precursors_cci project. The air mass factors have been reprocessed using the CAMS Reanalysis Model for the a priori vertical profiles. In addition to the main product results, such as SO2 slant column, vertical column and air mass factor, the Level 3 data files contain several additional parameters and diagnostic information such as uncertainties, a priori profiles and averaging kernels. Data are available in NetCDF format.\n\nThe European Space Agency (ESA) Precursors for Aerosol and Ozone Climate Change Initiative (Precursors CCI) project is part of ESA's Climate Change Initiative (CCI) to produce long term datasets of Essential Climate Variables derived from global satellite data (https://climate.esa.int/en/projects/precursors-for-aerosols-and-ozone/).",
+        "catalog_url": "https://catalogue.ceda.ac.uk/uuid/cb4a019f65434da79ec212c2941e0253",
+        "cci_project": "PREC",
+        "comment": "2026-04-21 17:45:09Z \n L3 gridding routine, l3-gome-so2 version 1.2.2 \n gome-cobra-template   version 1.3.2 \n qa value routine, qa-gome-so2 version 1.2.3",
+        "data_type": "SO2",
+        "ecv": "PREC",
+        "history": "2026-04-21 Generated from L2 orbit files at BIRA-IASB.",
+        "institute": "Belgian Institute for Space Aeronomy",
+        "platform_id": "ERS-2",
+        "processing_level": "L3C",
+        "product_string": "GOME_ERS2_BIRA-0180x0360_1M",
+        "product_version": "1-0",
+        "project": "Climate Change Initiative - European Space Agency",
+        "publication_date": "2026-07-16T11:08:56",
+        "references": "ESA CCI+ Precursors for Aerosols and Ozone project Algorithm Theoretical Basis Document, Precursors_cci+_D2.1_ATBD",
+        "sensor_id": "GOME",
+        "source": "GOME Level-1 spectral measurements on ERS-2, version 5.1 (European Space Agency)",
+        "title": "ESA Precursors for Aerosols and Ozone Climate Change Initiative (Precursors_cci): monthly L3 SO2 from GOME, version 1.0",
+        "uuid": "cb4a019f65434da79ec212c2941e0253"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "latitude": {
+            "attrs": {
+                "bounds": "latitude_bounds",
+                "chunk_sizes": 180,
+                "data_type": "float32",
+                "dimensions": [
+                    "latitude"
+                ],
+                "file_chunk_sizes": 180,
+                "file_dimensions": [
+                    "latitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    180
+                ],
+                "size": 180,
+                "standard_name": "latitude",
+                "units": "degree_north"
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "latitude"
+        },
+        "latitude_bounds": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    2
+                ],
+                "data_type": "float32",
+                "dimensions": [
+                    "latitude",
+                    "independent_2"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    2
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "independent_2"
+                ],
+                "fill_value": null,
+                "long_name": "grid latitude bounds",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    2
+                ],
+                "size": 360
+            },
+            "dims": [
+                "latitude",
+                "independent_2"
+            ],
+            "dtype": "float32",
+            "name": "latitude_bounds"
+        },
+        "longitude": {
+            "attrs": {
+                "bounds": "longitude_bounds",
+                "chunk_sizes": 360,
+                "data_type": "float32",
+                "dimensions": [
+                    "longitude"
+                ],
+                "file_chunk_sizes": 360,
+                "file_dimensions": [
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    360
+                ],
+                "size": 360,
+                "standard_name": "longitude",
+                "units": "degree_east"
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "longitude"
+        },
+        "longitude_bounds": {
+            "attrs": {
+                "chunk_sizes": [
+                    360,
+                    2
+                ],
+                "data_type": "float32",
+                "dimensions": [
+                    "longitude",
+                    "independent_2"
+                ],
+                "file_chunk_sizes": [
+                    360,
+                    2
+                ],
+                "file_dimensions": [
+                    "longitude",
+                    "independent_2"
+                ],
+                "fill_value": null,
+                "long_name": "grid longitude bounds",
+                "orig_data_type": "float32",
+                "shape": [
+                    360,
+                    2
+                ],
+                "size": 720
+            },
+            "dims": [
+                "longitude",
+                "independent_2"
+            ],
+            "dtype": "float32",
+            "name": "longitude_bounds"
+        },
+        "time": {
+            "attrs": {
+                "calendar": "standard",
+                "chunk_sizes": 1,
+                "data_type": "float64",
+                "dimensions": [
+                    "time"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "time"
+                ],
+                "fill_value": null,
+                "long_name": "number of days since 1995-01-01",
+                "orig_data_type": "float64",
+                "shape": [
+                    85
+                ],
+                "size": "85",
+                "standard_name": "time",
+                "units": "days since 1995-01-01 00:00:00 0:00"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "float64",
+            "name": "time"
+        }
+    },
+    "crs": "WGS84",
+    "data_id": "esacci.PREC.mon.L3C.SO2.GOME.ERS-2.GOME_ERS2_BIRA-0180x0360_1M.1-0.r1",
+    "data_type": "dataset",
+    "data_vars": {
+        "SO2_averaging_kernel": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    44
+                ],
+                "coordinates": "time latitude longitude vertical",
+                "data_type": "float32",
+                "description": "Averaging kernel",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "vertical"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    44
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "vertical"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 column averaging kernel",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360,
+                    44
+                ],
+                "size": "242352000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "vertical",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "SO2_averaging_kernel"
+        },
+        "SO2_slant_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "SO2 vertical column density",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "SO2_slant_column_number_density"
+        },
+        "SO2_slant_column_number_density_rms": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "SO2 slant column number density fitting rms",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "RMS of the COBRA results",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "SO2_slant_column_number_density_rms"
+        },
+        "SO2_slant_column_number_density_uncertainty": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "SO2 slant column number density uncertainty",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "SO2_slant_column_number_density_uncertainty"
+        },
+        "SO2_volume_mixing_ratio_dry_air_apriori": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    44
+                ],
+                "coordinates": "time latitude longitude layer",
+                "data_type": "float32",
+                "description": "a priori SO2 vertical profile",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "vertical"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    44
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "vertical"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 a priori profile",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360,
+                    44
+                ],
+                "size": "242352000",
+                "units": "ppv"
+            },
+            "dims": [
+                "time",
+                "vertical",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "SO2_volume_mixing_ratio_dry_air_apriori"
+        },
+        "cloud_fraction": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "effective cloud fraction",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "cloud fraction",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "cloud_fraction"
+        },
+        "cloud_pressure": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "cloud top pressure",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "cloud pressure",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "Pa"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "cloud_pressure"
+        },
+        "ctm_sigma_a": {
+            "attrs": {
+                "ancillary_variables": "surface_pressure ctm_sigma_b",
+                "chunk_sizes": 1,
+                "coordinates": "vertical",
+                "data_type": "float32",
+                "description": "ctm sigma-values a, pressure = ctm_sigma_a + surface_pressure * ctm_sigma_b",
+                "dimensions": [
+                    "vertical"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "vertical"
+                ],
+                "fill_value": null,
+                "long_name": "ctm sigma-values a",
+                "orig_data_type": "float32",
+                "shape": [
+                    44
+                ],
+                "size": 44,
+                "units": "hPa"
+            },
+            "dims": [
+                "vertical"
+            ],
+            "dtype": "float32",
+            "name": "ctm_sigma_a"
+        },
+        "ctm_sigma_b": {
+            "attrs": {
+                "ancillary_variables": "surface_pressure ctm_sigma_a",
+                "chunk_sizes": 1,
+                "coordinates": "vertical",
+                "data_type": "float32",
+                "description": "ctm sigma-values b, pressure = ctm_sigma_a + surface_pressure * ctm_sigma_b",
+                "dimensions": [
+                    "vertical"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "vertical"
+                ],
+                "fill_value": null,
+                "long_name": "ctm sigma-values b",
+                "orig_data_type": "float32",
+                "shape": [
+                    44
+                ],
+                "size": 44,
+                "units": "1"
+            },
+            "dims": [
+                "vertical"
+            ],
+            "dtype": "float32",
+            "name": "ctm_sigma_b"
+        },
+        "eff_date": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float64",
+                "description": "effective date of observation",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "effective date",
+                "orig_data_type": "float64",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float64",
+            "name": "eff_date"
+        },
+        "eff_fract_day": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "effective fractional day in local solar time. UTC = local_solar_time - longitude/180",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "effective fractional day in local solar time",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "eff_fract_day"
+        },
+        "qa_L3": {
+            "attrs": {
+                "_Unsigned": "false",
+                "ancillary_variables": "tropospheric_SO2_column_number_density_clear tropospheric_SO2_column_number_density",
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "uint16",
+                "description": "gridded data quality assurance value",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": 65535,
+                "long_name": "SO2 QA L3",
+                "orig_data_type": "uint8",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "uint16",
+            "name": "qa_L3"
+        },
+        "surface_albedo": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "Surface reflectance obtained from the TROPOMI Directional Lambertian Equivalent Reflectance database created by the Royal Netherlands Meteorological Institute (KNMI)",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "surface albedo at 328 and 376nm",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "surface_albedo"
+        },
+        "surface_pressure": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "surface pressure",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "surface pressure",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "Pa"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "surface_pressure"
+        },
+        "total_SO2_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "SO2 vertical column density",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density"
+        },
+        "total_SO2_column_number_density_amf": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "air mass factor",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 AMF",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_amf"
+        },
+        "total_SO2_column_number_density_amf_clear": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "air mass factor, no cloud correction",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 AMF clear",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": ""
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_amf_clear"
+        },
+        "total_SO2_column_number_density_apriori": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "a priori SO2 vertical column number density (integrated profile)",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 VCD CTM",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_apriori"
+        },
+        "total_SO2_column_number_density_box": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    3
+                ],
+                "data_type": "float32",
+                "description": "SO2 vertical column density at 1km, 7km and 15km",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "independent_3"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360,
+                    3
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude",
+                    "independent_3"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360,
+                    3
+                ],
+                "size": "16524000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "independent_3",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_box"
+        },
+        "total_SO2_column_number_density_clear": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "SO2 vertical column density_clear",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_clear"
+        },
+        "total_SO2_column_number_density_clear_std": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "Standard deviation of the SO2 total vertical column number density without cloud correction, within the cell",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_clear_std"
+        },
+        "total_SO2_column_number_density_count": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "count SO2 tropospheric vertical column number density",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_count"
+        },
+        "total_SO2_column_number_density_std": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "Standard deviation of the  SO2 total vertical column number density, within the cell",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_std"
+        },
+        "total_SO2_column_number_density_uncertainty_random": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "Random uncertainty on the background-corrected SO2 total vertical column number density",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 VCDER",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_uncertainty_random"
+        },
+        "total_SO2_column_number_density_uncertainty_systematic": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "Systematic uncertainty on the SO2 total vertical column number density",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 VCDES",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_uncertainty_systematic"
+        },
+        "total_SO2_column_number_density_uncertainty_systematic_kernel": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "coordinates": "time longitude latitude",
+                "data_type": "float32",
+                "description": "Systematic uncertainty on the background-corrected SO2 total vertical column number density, without the profile uncertainty contribution",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "SO2 VCDESK",
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_SO2_column_number_density_uncertainty_systematic_kernel"
+        },
+        "weight": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "time",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "orig_data_type": "float32",
+                "shape": [
+                    85,
+                    180,
+                    360
+                ],
+                "size": "5508000",
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "weight"
+        }
+    },
+    "dims": {
+        "independent_2": 2,
+        "independent_3": 3,
+        "lat": 180,
+        "lon": 360,
+        "time": 85,
+        "vertical": 44
+    },
+    "open_params_schema": {
+        "additionalProperties": false,
+        "properties": {
+            "bbox": {
+                "items": [
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    }
+                ],
+                "type": "array"
+            },
+            "normalize_data": {
+                "default": true,
+                "type": "boolean"
+            },
+            "time_range": {
+                "items": [
+                    {
+                        "format": "date",
+                        "maxDate": "2003-06-30",
+                        "minDate": "1996-04-01",
+                        "type": "string"
+                    },
+                    {
+                        "format": "date",
+                        "maxDate": "2003-06-30",
+                        "minDate": "1996-04-01",
+                        "type": "string"
+                    }
+                ],
+                "type": "array"
+            },
+            "variable_names": {
+                "items": {
+                    "enum": [
+                        "SO2_slant_column_number_density",
+                        "SO2_slant_column_number_density_rms",
+                        "SO2_slant_column_number_density_uncertainty",
+                        "total_SO2_column_number_density_count",
+                        "total_SO2_column_number_density_box",
+                        "weight",
+                        "total_SO2_column_number_density_std",
+                        "total_SO2_column_number_density_uncertainty_random",
+                        "total_SO2_column_number_density_uncertainty_systematic",
+                        "total_SO2_column_number_density_uncertainty_systematic_kernel",
+                        "SO2_volume_mixing_ratio_dry_air_apriori",
+                        "total_SO2_column_number_density_apriori",
+                        "ctm_sigma_a",
+                        "ctm_sigma_b",
+                        "total_SO2_column_number_density",
+                        "total_SO2_column_number_density_clear",
+                        "total_SO2_column_number_density_clear_std",
+                        "eff_fract_day",
+                        "eff_date",
+                        "SO2_averaging_kernel",
+                        "qa_L3",
+                        "total_SO2_column_number_density_amf",
+                        "total_SO2_column_number_density_amf_clear",
+                        "surface_albedo",
+                        "cloud_fraction",
+                        "surface_pressure",
+                        "cloud_pressure"
+                    ],
+                    "type": "string"
+                },
+                "type": "array"
+            }
+        },
+        "type": "object"
+    },
+    "spatial_res": 1.0,
+    "time_period": "1M",
+    "time_range": [
+        "1996-04-01",
+        "2003-06-30"
+    ]
+}

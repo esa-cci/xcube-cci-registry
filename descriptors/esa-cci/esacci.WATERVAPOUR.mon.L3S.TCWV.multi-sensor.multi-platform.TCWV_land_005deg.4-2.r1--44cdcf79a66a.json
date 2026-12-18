@@ -1,0 +1,741 @@
+{
+    "attrs": {
+        "abstract": "This dataset consists of monthly total column water vapour (TCWV) over land, at a 0.05 degree resolution, observed by various satellite instruments. \nIt has been produced by the European Space Agency Water Vapour Climate Change Initiative (Water_Vapour_cci), and forms part of their TCVW over land Climate Data Record 1 (TCWV-land (CDR-1)).\n\nThis version of the data is v4.2. This is an updated dataset from the v3.2 product, in summary providing the following improvements:\n- Time series has been extended, now covering years 2000-2023.\n- L1b input data has been extended by using the full time range of Terra MODIS measurements, and by ingesting Aqua MODIS and Sentinel-3 OLCI-B as additional sensors.\n- Number of L2 observations contributing to a L3 grid cell is now provided per single sensor.\n- Flags have been revised and extended.",
+        "catalog_url": "https://catalogue.ceda.ac.uk/uuid/e86d5d9d7bd6430e98282475e2252226",
+        "cci_project": "WATERVAPOUR",
+        "comment": "These data were produced in the frame of the Water Vapour ECV (Water_Vapour_cci) of the ESA Climate Change Initiative Extension (CCI+) Phase 1.",
+        "data_type": "TCWV",
+        "ecv": "WATERVAPOUR",
+        "history": "python nc_compliance_daily.py /hd4/yarn/local/usercache/olaf/appcache/application_1734532334278_8796/container_1734532334278_8796_01_000002/l3_tcwv_modis_terra_005deg_2000-05-01_2000-05-31.nc",
+        "institute": "European Space Agency",
+        "platform_id": "multi-platform",
+        "processing_level": "L3S",
+        "product_string": "TCWV_land_005deg",
+        "product_version": "4-2",
+        "project": "Climate Change Initiative - European Space Agency",
+        "publication_date": "2026-07-01T13:51:09",
+        "references": "WV_cci D2.2: ATBD Part 1 - MERIS-MODIS-OLCI L2 Products, Issue 2.1, 21 January 2021; WV_cci D4.2: CRDP Issue 3.0, 11 August 2021 ",
+        "sensor_id": "multi-sensor",
+        "source": "Near-infrared Level 3 data over land from Brockmann Consult and Spectral Earth",
+        "title": "ESA Water Vapour Climate Change Initiative (Water_Vapour_cci): Total Column Water Vapour monthly gridded data over land at 0.05 degree resolution, version 4.2",
+        "uuid": "e86d5d9d7bd6430e98282475e2252226"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "lat": {
+            "attrs": {
+                "axis": "Y",
+                "bounds": "lat_bnds",
+                "chunk_sizes": 3600,
+                "data_type": "float64",
+                "dimensions": [
+                    "lat"
+                ],
+                "file_chunk_sizes": 3600,
+                "file_dimensions": [
+                    "lat"
+                ],
+                "fill_value": null,
+                "long_name": "Latitude",
+                "orig_data_type": "float64",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    3600
+                ],
+                "size": 3600,
+                "standard_name": "latitude",
+                "units": "degrees_north ",
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "dims": [
+                "lat"
+            ],
+            "dtype": "float64",
+            "name": "lat"
+        },
+        "lat_bnds": {
+            "attrs": {
+                "chunk_sizes": [
+                    3600,
+                    2
+                ],
+                "comment": "Contains the northern and southern boundaries of the grid cells.",
+                "data_type": "float32",
+                "dimensions": [
+                    "lat",
+                    "nv"
+                ],
+                "file_chunk_sizes": [
+                    3600,
+                    2
+                ],
+                "file_dimensions": [
+                    "lat",
+                    "nv"
+                ],
+                "fill_value": null,
+                "long_name": "Latitude cell boundaries",
+                "orig_data_type": "float32",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    3600,
+                    2
+                ],
+                "size": 7200,
+                "valid_range": [
+                    -90.0,
+                    90.0
+                ]
+            },
+            "dims": [
+                "lat",
+                "nv"
+            ],
+            "dtype": "float32",
+            "name": "lat_bnds"
+        },
+        "lon": {
+            "attrs": {
+                "axis": "X",
+                "bounds": "lon_bnds",
+                "chunk_sizes": 7200,
+                "data_type": "float64",
+                "dimensions": [
+                    "lon"
+                ],
+                "file_chunk_sizes": 7200,
+                "file_dimensions": [
+                    "lon"
+                ],
+                "fill_value": null,
+                "long_name": "Longitude",
+                "orig_data_type": "float64",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    7200
+                ],
+                "size": 7200,
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "dims": [
+                "lon"
+            ],
+            "dtype": "float64",
+            "name": "lon"
+        },
+        "lon_bnds": {
+            "attrs": {
+                "chunk_sizes": [
+                    7200,
+                    2
+                ],
+                "comment": "Contains the eastern and western boundaries of the grid cells.",
+                "data_type": "float32",
+                "dimensions": [
+                    "lon",
+                    "nv"
+                ],
+                "file_chunk_sizes": [
+                    7200,
+                    2
+                ],
+                "file_dimensions": [
+                    "lon",
+                    "nv"
+                ],
+                "fill_value": null,
+                "long_name": "Longitude cell boundaries",
+                "orig_data_type": "float32",
+                "reference_datum": "geographical coordinates, WGS84 projection",
+                "shape": [
+                    7200,
+                    2
+                ],
+                "size": 14400,
+                "valid_range": [
+                    -180.0,
+                    180.0
+                ]
+            },
+            "dims": [
+                "lon",
+                "nv"
+            ],
+            "dtype": "float32",
+            "name": "lon_bnds"
+        },
+        "time": {
+            "attrs": {
+                "axis": "T",
+                "bounds": "time_bnds",
+                "calendar": "gregorian",
+                "chunk_sizes": 1,
+                "data_type": "int64",
+                "dimensions": [
+                    "time"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "time"
+                ],
+                "fill_value": 9223372036854775807,
+                "long_name": "Product dataset time given as days since 1970-01-01",
+                "orig_data_type": "int32",
+                "shape": [
+                    286
+                ],
+                "size": "286",
+                "standard_name": "time",
+                "units": "days since 1970-01-01"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "int64",
+            "name": "time"
+        },
+        "time_bnds": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    2
+                ],
+                "comment": "Contains the start and end times for the time period the data represent.",
+                "data_type": "int64",
+                "dimensions": [
+                    "time",
+                    "nv"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    2
+                ],
+                "file_dimensions": [
+                    "time",
+                    "nv"
+                ],
+                "fill_value": 9223372036854775807,
+                "long_name": "Time cell boundaries",
+                "orig_data_type": "int32",
+                "shape": [
+                    286,
+                    2
+                ],
+                "size": "572"
+            },
+            "dims": [
+                "time",
+                "nv"
+            ],
+            "dtype": "int64",
+            "name": "time_bnds"
+        }
+    },
+    "crs": "WGS84",
+    "data_id": "esacci.WATERVAPOUR.mon.L3S.TCWV.multi-sensor.multi-platform.TCWV_land_005deg.4-2.r1",
+    "data_type": "dataset",
+    "data_vars": {
+        "atmospheric_conditions_flag": {
+            "attrs": {
+                "_Unsigned": "true",
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "data_type": "uint16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": 65535,
+                "flag_meanings": "NO_OBSERVATION CLEAR PARTLY_CLOUDY_OVER_LAND CLOUD_OVER_LAND HEAVY_PRECIP_OVER_OCEAN",
+                "flag_values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "long_name": "Atmospheric conditions flag",
+                "orig_data_type": "uint16",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "standard_name": "status_flag ",
+                "units": " ",
+                "valid_range": [
+                    0,
+                    4
+                ]
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "uint16",
+            "name": "atmospheric_conditions_flag"
+        },
+        "crs": {
+            "attrs": {
+                "chunk_sizes": [
+                    1
+                ],
+                "comment": "A coordinate reference system (CRS) defines how the georeferenced spatial data relates to real locations on the Earth's surface ",
+                "data_type": "int64",
+                "dimensions": [],
+                "file_chunk_sizes": [
+                    1
+                ],
+                "file_dimensions": [],
+                "fill_value": 9223372036854775807,
+                "i2m": "0.05,0.0,0.0,-0.05,-180.0,90.0",
+                "long_name": "Coordinate Reference System ",
+                "orig_data_type": "int32",
+                "shape": [
+                    1
+                ],
+                "size": 1,
+                "wkt": "GEOGCS[\\\"WGS84(DD)\\\", \n  DATUM[\\\"WGS84\\\", \n    SPHEROID[\\\"WGS84\\\", 6378137.0, 298.257223563]], \n  PRIMEM[\\\"Greenwich\\\", 0.0], \n  UNIT[\\\"degree\\\", 0.017453292519943295], \n  AXIS[\\\"Geodetic longitude\\\", EAST], \n  AXIS[\\\"Geodetic latitude\\\", NORTH]]"
+            },
+            "dims": [],
+            "dtype": "int64",
+            "name": "crs"
+        },
+        "num_days_tcwv": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -1,
+                "long_name": "Number of days in month with a valid TCWV value in L3 grid cell",
+                "orig_data_type": "int32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "units": " "
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int32",
+            "name": "num_days_tcwv"
+        },
+        "num_obs_MODIS_TERRA": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "int32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": -2147483648,
+                "long_name": "Number of Total Column of Water Vapour retrievals contributing to L3 grid cell",
+                "orig_data_type": "int32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "units": " "
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "int32",
+            "name": "num_obs_MODIS_TERRA"
+        },
+        "stdv": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": null,
+                "long_name": "Standard deviation of Total Column of Water Vapour",
+                "orig_data_type": "float32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "units": "kg/m2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "stdv"
+        },
+        "surface_type_flag": {
+            "attrs": {
+                "_Unsigned": "true",
+                "chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "data_type": "uint16",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1800,
+                    3600
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": 65535,
+                "flag_meanings": "LAND OCEAN INLAND_WATER PERMANENT_WETLANDS SEA_ICE COAST PARTLY_SEA_ICE",
+                "flag_values": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "long_name": "Surface type flag",
+                "orig_data_type": "uint16",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "standard_name": "status_flag ",
+                "units": " ",
+                "valid_range": [
+                    0,
+                    6
+                ]
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "uint16",
+            "name": "surface_type_flag"
+        },
+        "tcwv": {
+            "attrs": {
+                "actual_range": [
+                    0.20723578,
+                    69.98
+                ],
+                "ancillary_variables": "stdv num_obs",
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": null,
+                "long_name": "Total Column of Water",
+                "orig_data_type": "float32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "standard_name": "atmosphere_water_vapor_content ",
+                "units": "kg/m2",
+                "valid_range": [
+                    0.0,
+                    70.0
+                ]
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tcwv"
+        },
+        "tcwv_err": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": null,
+                "long_name": "Average retrieval uncertainty",
+                "orig_data_type": "float32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "units": "kg/m2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tcwv_err"
+        },
+        "tcwv_ran": {
+            "attrs": {
+                "chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "coordinates": "lat lon",
+                "data_type": "float32",
+                "dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "file_chunk_sizes": [
+                    1,
+                    1200,
+                    2400
+                ],
+                "file_dimensions": [
+                    "time",
+                    "lat",
+                    "lon"
+                ],
+                "fill_value": null,
+                "long_name": "Random retrieval uncertainty",
+                "orig_data_type": "float32",
+                "shape": [
+                    286,
+                    3600,
+                    7200
+                ],
+                "size": "7413120000",
+                "units": "kg/m2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tcwv_ran"
+        }
+    },
+    "dims": {
+        "lat": 3600,
+        "lon": 7200,
+        "nv": 2,
+        "time": 286
+    },
+    "open_params_schema": {
+        "additionalProperties": false,
+        "properties": {
+            "bbox": {
+                "items": [
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    }
+                ],
+                "type": "array"
+            },
+            "normalize_data": {
+                "default": true,
+                "type": "boolean"
+            },
+            "time_range": {
+                "items": [
+                    {
+                        "format": "date",
+                        "maxDate": "2023-12-31",
+                        "minDate": "2000-03-01",
+                        "type": "string"
+                    },
+                    {
+                        "format": "date",
+                        "maxDate": "2023-12-31",
+                        "minDate": "2000-03-01",
+                        "type": "string"
+                    }
+                ],
+                "type": "array"
+            },
+            "variable_names": {
+                "items": {
+                    "enum": [
+                        "atmospheric_conditions_flag",
+                        "surface_type_flag",
+                        "num_days_tcwv",
+                        "tcwv",
+                        "num_obs_MODIS_TERRA",
+                        "stdv",
+                        "tcwv_err",
+                        "tcwv_ran",
+                        "crs"
+                    ],
+                    "type": "string"
+                },
+                "type": "array"
+            }
+        },
+        "type": "object"
+    },
+    "spatial_res": 0.05,
+    "time_period": "1M",
+    "time_range": [
+        "2000-03-01",
+        "2023-12-31"
+    ]
+}

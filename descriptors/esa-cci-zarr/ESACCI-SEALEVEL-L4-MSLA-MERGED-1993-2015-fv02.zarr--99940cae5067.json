@@ -1,0 +1,141 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.6",
+        "catalogue_url": "https://catalogue.ceda.ac.uk/uuid/142052b9dc754f6da47a631e35ec4609python",
+        "cdm_data_type": "Grid",
+        "comment": "These data were produced at CLS as part of the ESA Sea Level CCI project.",
+        "contact": "info-sealevel@esa-sealevel-cci.org",
+        "creator_email": "info-sealevel@esa-sealevel-cci.org",
+        "creator_name": "ESA, CLS",
+        "creator_url": "http://www.esa-sealevel-cci.org/",
+        "date_created": "2016-12-02 00:00:00",
+        "geospatial_lat_max": 89.875,
+        "geospatial_lat_min": -89.875,
+        "geospatial_lat_resolution": 0.25,
+        "geospatial_lat_units": "degrees_north",
+        "geospatial_lon_max": 359.875,
+        "geospatial_lon_min": 0.125,
+        "geospatial_lon_resolution": 0.25,
+        "geospatial_lon_units": "degrees_east",
+        "geospatial_vertical_max": 0.0,
+        "geospatial_vertical_min": 0.0,
+        "history": "2016-12-02 00:00:00 : creation",
+        "id": "DT-MSLA-MERGED-MONTH",
+        "institution": "ESA, CLS, CNES",
+        "keywords": "altimetry",
+        "keywords_vocabulary": "NetCDF COARDS Climate and Forecast Standard Names",
+        "license": "ESA CCI Data Policy: free and open access.",
+        "naming_authority": "ESA CCI",
+        "platform": "ERS-1, ERS-2, ENVISAT, TOPEX/Poseidon, Jason-1, Jason-2, GFO, CryoSat-2, SARAL",
+        "product_version": 2.0,
+        "project": "Climate Change Initiative - European Space Agency",
+        "references": "http://www.esa-sealevel-cci.org/products",
+        "sensor": "RA, RA2, Poseidon-1, Poseidon-2, Poseidon-3, GFO-RA, SARAL, AltiKa",
+        "source": "ERS-1 Phase C OPR V6, ERS-1 Phase E OPR V3, ERS-1 Phase F OPR V3, ERS-1 Phase G OPR V6, ERS-2 OPR V6, Envisat V2.1, TOPEX/Poseidon MGDR, Jason-1 GDR-C, Jason-2 GDR-D, GFO GDR NOAA, CryoSat-2 CCP CNES, SARAL GDR-T patch 2",
+        "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Metadata Convention Standard Name Table v28",
+        "summary": "This dataset contains Level-4 monthly global sea surface height products from satellite observations",
+        "time_coverage_duration": "P1M",
+        "time_coverage_end": "2015-12-31",
+        "time_coverage_resolution": "P1M",
+        "time_coverage_start": "1993-01-01",
+        "title": "Monthly averaged sea level anomalies",
+        "tracking_id": ""
+    },
+    "bbox": [
+        0.0,
+        -90.0,
+        360.0,
+        90.0
+    ],
+    "coords": {
+        "date_bounds": {
+            "chunks": [
+                21,
+                2
+            ],
+            "dims": [
+                "time",
+                "n"
+            ],
+            "dtype": "object",
+            "name": "date_bounds"
+        },
+        "lat": {
+            "attrs": {
+                "axis": "Y",
+                "long_name": "Latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_max": 89.875,
+                "valid_min": -89.875
+            },
+            "dims": [
+                "lat"
+            ],
+            "dtype": "float32",
+            "name": "lat"
+        },
+        "lon": {
+            "attrs": {
+                "axis": "X",
+                "long_name": "Longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_max": 359.875,
+                "valid_min": 0.125
+            },
+            "dims": [
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "lon"
+        },
+        "time": {
+            "attrs": {
+                "bounds": "date_bounds",
+                "long_name": "time",
+                "month": "January 1993",
+                "standard_name": "time"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "object",
+            "name": "time"
+        }
+    },
+    "data_id": "ESACCI-SEALEVEL-L4-MSLA-MERGED-1993-2015-fv02.zarr",
+    "data_type": "dataset",
+    "data_vars": {
+        "sla": {
+            "attrs": {
+                "long_name": "Monthly sea level anomalies",
+                "standard_name": "sea_surface_height_above_sea_level",
+                "units": "m"
+            },
+            "chunks": [
+                21,
+                720,
+                720
+            ],
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "sla"
+        }
+    },
+    "dims": {
+        "lat": 720,
+        "lon": 1440,
+        "n": 2,
+        "time": 276
+    },
+    "spatial_res": 0.25,
+    "time_range": [
+        "1993-01-01",
+        "2015-12-31"
+    ]
+}

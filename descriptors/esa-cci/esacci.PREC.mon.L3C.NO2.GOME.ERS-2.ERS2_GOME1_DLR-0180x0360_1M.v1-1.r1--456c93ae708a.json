@@ -1,0 +1,1165 @@
+{
+    "attrs": {
+        "abstract": "This nitrogen dioxide (NO2) climate data record (CDR) is a newly developed monthly Level 3 product derived from measurements by the Global Ozone Monitoring Experiment (GOME) onboard the European Remote Sensing Satellite (ERS-2). The dataset has been generated within the framework of the ESA Climate Change Initiative (CCI) Precursors for Aerosols and Ozone project.\n\nThe GOME NO2 Level 3 product contains comprehensive information, including essential variables (e.g., total, stratospheric, and tropospheric NO2 vertical column densities) and their uncertainties, observation viewing geometries, auxiliary input variables (e.g., surface albedo and cloud properties), and vertically resolved information (e.g., a priori profiles and averaging kernels) for each grid cell. The dataset is available at two spatial resolutions: 0.5\u00b0 \u00d7 0.5\u00b0 and 1.0\u00b0 \u00d7 1.0\u00b0.\n\nThe version number is 1.1. The data are provided in NetCDF format.",
+        "catalog_url": "https://catalogue.ceda.ac.uk/uuid/d97ab4186e59417db70138662996f28a",
+        "cci_project": "PREC",
+        "comment": "These data were produced as part of the ESA CCI+ Precursors for Aerosols and Ozone ECV project",
+        "data_type": "NO2",
+        "ecv": "PREC",
+        "institute": "Deutsches Zentrum fuer Luft- und Raumfahrt",
+        "platform_id": "ERS-2",
+        "processing_level": "L3C",
+        "product_string": "ERS2_GOME1_DLR-0180x0360_1M",
+        "product_version": "v1-1",
+        "project": "Climate Change Initiative - European Space Agency",
+        "publication_date": "2026-08-03T08:14:41",
+        "sensor_id": "GOME",
+        "source": "GOME/ERS-2 QA4ECV Level 2 Data",
+        "title": "ESA Precursors for Aerosols and Ozone Climate Change Initiative (Precursors_cci): Precursors morning GOME NO2 L3 data products, version 1.1",
+        "uuid": "d97ab4186e59417db70138662996f28a"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "latitude": {
+            "attrs": {
+                "chunk_sizes": 180,
+                "data_type": "float32",
+                "dimensions": [
+                    "latitude"
+                ],
+                "file_chunk_sizes": 180,
+                "file_dimensions": [
+                    "latitude"
+                ],
+                "fill_value": null,
+                "long_name": "Latitude",
+                "orig_data_type": "float32",
+                "shape": [
+                    180
+                ],
+                "size": 180,
+                "units": "degrees_north"
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "chunk_sizes": 360,
+                "data_type": "float32",
+                "dimensions": [
+                    "longitude"
+                ],
+                "file_chunk_sizes": 360,
+                "file_dimensions": [
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "Longitude",
+                "orig_data_type": "float32",
+                "shape": [
+                    360
+                ],
+                "size": 360,
+                "units": "degrees_east"
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "longitude"
+        },
+        "time": {
+            "attrs": {
+                "chunk_sizes": 1,
+                "data_type": "float64",
+                "dimensions": [
+                    "time"
+                ],
+                "file_chunk_sizes": 1,
+                "file_dimensions": [
+                    "time"
+                ],
+                "fill_value": null,
+                "long_name": "number of days since 1995-01-01",
+                "orig_data_type": "float64",
+                "shape": [
+                    87
+                ],
+                "size": "87",
+                "standard_name": "time",
+                "units": "days since 1995-01-01 00:00:00 0:00"
+            },
+            "dims": [
+                "time"
+            ],
+            "dtype": "float64",
+            "name": "time"
+        }
+    },
+    "crs": "WGS84",
+    "data_id": "esacci.PREC.mon.L3C.NO2.GOME.ERS-2.ERS2_GOME1_DLR-0180x0360_1M.v1-1.r1",
+    "data_type": "dataset",
+    "data_vars": {
+        "NO2_slant_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "NO2 slant column number density",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "NO2 SCD",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "NO2_slant_column_number_density"
+        },
+        "NO2_slant_column_number_density_uncertainty": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "uncertainty in NO2 slant column number density",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "NO2 SCD uncertainty",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "NO2_slant_column_number_density_uncertainty"
+        },
+        "air_mass_factor_clear": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "tropospheric air mass factor for clear-sky scenes",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "AMF clear",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "air_mass_factor_clear"
+        },
+        "air_mass_factor_total": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "total air mass factor",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "AMF total",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "air_mass_factor_total"
+        },
+        "air_mass_factor_troposphere": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "tropospheric air mass factor",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "AMF troposphere",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "air_mass_factor_troposphere"
+        },
+        "averaging_kernel": {
+            "attrs": {
+                "chunk_sizes": [
+                    34,
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "NO2 full column averaging kernel",
+                "dimensions": [
+                    "vertical",
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    34,
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "vertical",
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "averaging kernel",
+                "orig_data_type": "float32",
+                "shape": [
+                    34,
+                    180,
+                    360
+                ],
+                "size": 2203200,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "vertical",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "averaging_kernel"
+        },
+        "cloud_fraction": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "cloud fraction",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "cloud fraction",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "cloud_fraction"
+        },
+        "cloud_pressure": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "cloud optical centroid pressure",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "cloud optical centroid pressure",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "hPa"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "cloud_pressure"
+        },
+        "cloud_radiance_fraction": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "cloud radiance fraction for NO2 retrieval",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "cloud radiance fraction",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "cloud_radiance_fraction"
+        },
+        "eff_date": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "effective date of observation, defined as the pixel-count-weighted mean observation date within the aggregation period",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "effective date",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "days since 1996-05-01 00:00:00"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "eff_date"
+        },
+        "eff_frac_day": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "effective fractional day in local solar time. UTC = local_solar_time - longitude/180",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "effective fractional day in local solar time",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "eff_frac_day"
+        },
+        "no_observations": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "count of distinct UTC days contributing pixels to this cell",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "number of contributing observation days",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "no_observations"
+        },
+        "qa_L3": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "gridded data quality assurance value (0:not valid, 1:valid)",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "data quality assurance value",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "qa_L3"
+        },
+        "relative_azimuth_angle": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "relative azimuth angle",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "relative azimuth angle",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "degree"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "relative_azimuth_angle"
+        },
+        "solar_zenith_angle": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "solar zenith angle",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "solar zenith angle",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "degree"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "solar_zenith_angle"
+        },
+        "stratospheric_NO2_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "stratospheric NO2 vertical column number density",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "stratospheric NO2 VCD",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "stratospheric_NO2_column_number_density"
+        },
+        "surface_albedo": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "surface albedo in the NO2 fit window (440.0 nm)",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "surface albedo in the NO2 fit window",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "1"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "surface_albedo"
+        },
+        "tm5_pressure_level_a": {
+            "attrs": {
+                "chunk_sizes": [
+                    34,
+                    2
+                ],
+                "data_type": "float32",
+                "description": "TM5 hybrid A coefficient",
+                "dimensions": [
+                    "vertical",
+                    "bounds"
+                ],
+                "file_chunk_sizes": [
+                    34,
+                    2
+                ],
+                "file_dimensions": [
+                    "vertical",
+                    "bounds"
+                ],
+                "fill_value": null,
+                "long_name": "TM5 sigma values a",
+                "orig_data_type": "float32",
+                "shape": [
+                    34,
+                    2
+                ],
+                "size": 68,
+                "units": "Pa"
+            },
+            "dims": [
+                "vertical",
+                "bounds"
+            ],
+            "dtype": "float32",
+            "name": "tm5_pressure_level_a"
+        },
+        "tm5_pressure_level_b": {
+            "attrs": {
+                "chunk_sizes": [
+                    34,
+                    2
+                ],
+                "data_type": "float32",
+                "description": "TM5 hybrid B coefficient",
+                "dimensions": [
+                    "vertical",
+                    "bounds"
+                ],
+                "file_chunk_sizes": [
+                    34,
+                    2
+                ],
+                "file_dimensions": [
+                    "vertical",
+                    "bounds"
+                ],
+                "fill_value": null,
+                "long_name": "TM5 sigma values b",
+                "orig_data_type": "float32",
+                "shape": [
+                    34,
+                    2
+                ],
+                "size": 68,
+                "units": "Pa"
+            },
+            "dims": [
+                "vertical",
+                "bounds"
+            ],
+            "dtype": "float32",
+            "name": "tm5_pressure_level_b"
+        },
+        "tm5_surface_pressure": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "surface pressure of the ground pixel",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "surface pressure",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "hPa"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tm5_surface_pressure"
+        },
+        "tm5_tropopause_layer_index": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "TM5 layer index of the highest layer in the tropopause",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "TM5 layer index of the tropopause",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": 1
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tm5_tropopause_layer_index"
+        },
+        "total_NO2_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "total NO2 vertical column number density",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "total NO2 VCD",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "total_NO2_column_number_density"
+        },
+        "tropospheric_NO2_column_number_density": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "tropospheric NO2 vertical column number density",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "tropospheric NO2 VCD",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tropospheric_NO2_column_number_density"
+        },
+        "tropospheric_NO2_column_number_density_uncertainty": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "total uncertainty in tropospheric NO2 VCD",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "tropospheric NO2 VCD uncertainty",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "molec/cm^2"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "tropospheric_NO2_column_number_density_uncertainty"
+        },
+        "viewing_zenith_angle": {
+            "attrs": {
+                "chunk_sizes": [
+                    180,
+                    360
+                ],
+                "data_type": "float32",
+                "description": "line-of-sight zenith angle",
+                "dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "file_chunk_sizes": [
+                    180,
+                    360
+                ],
+                "file_dimensions": [
+                    "latitude",
+                    "longitude"
+                ],
+                "fill_value": null,
+                "long_name": "viewing zenith angle",
+                "orig_data_type": "float32",
+                "shape": [
+                    180,
+                    360
+                ],
+                "size": 64800,
+                "units": "degree"
+            },
+            "dims": [
+                "time",
+                "lat",
+                "lon"
+            ],
+            "dtype": "float32",
+            "name": "viewing_zenith_angle"
+        }
+    },
+    "dims": {
+        "bounds": 2,
+        "lat": 180,
+        "lon": 360,
+        "time": 87,
+        "vertical": 34
+    },
+    "open_params_schema": {
+        "additionalProperties": false,
+        "properties": {
+            "bbox": {
+                "items": [
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 180.0,
+                        "minimum": -180.0,
+                        "type": "number"
+                    },
+                    {
+                        "maximum": 90.0,
+                        "minimum": -90.0,
+                        "type": "number"
+                    }
+                ],
+                "type": "array"
+            },
+            "normalize_data": {
+                "default": true,
+                "type": "boolean"
+            },
+            "time_range": {
+                "items": [
+                    {
+                        "format": "date",
+                        "maxDate": "2003-06-30",
+                        "minDate": "1996-03-01",
+                        "type": "string"
+                    },
+                    {
+                        "format": "date",
+                        "maxDate": "2003-06-30",
+                        "minDate": "1996-03-01",
+                        "type": "string"
+                    }
+                ],
+                "type": "array"
+            },
+            "variable_names": {
+                "items": {
+                    "enum": [
+                        "tropospheric_NO2_column_number_density",
+                        "tropospheric_NO2_column_number_density_uncertainty",
+                        "stratospheric_NO2_column_number_density",
+                        "total_NO2_column_number_density",
+                        "air_mass_factor_troposphere",
+                        "air_mass_factor_clear",
+                        "NO2_slant_column_number_density",
+                        "NO2_slant_column_number_density_uncertainty",
+                        "cloud_fraction",
+                        "cloud_radiance_fraction",
+                        "cloud_pressure",
+                        "solar_zenith_angle",
+                        "viewing_zenith_angle",
+                        "qa_L3",
+                        "eff_frac_day",
+                        "relative_azimuth_angle",
+                        "surface_albedo",
+                        "tm5_surface_pressure",
+                        "tm5_pressure_level_a",
+                        "tm5_pressure_level_b",
+                        "tm5_tropopause_layer_index",
+                        "air_mass_factor_total",
+                        "averaging_kernel",
+                        "eff_date",
+                        "no_observations"
+                    ],
+                    "type": "string"
+                },
+                "type": "array"
+            }
+        },
+        "type": "object"
+    },
+    "spatial_res": 1.0,
+    "time_period": "1M",
+    "time_range": [
+        "1996-03-01",
+        "2003-06-30"
+    ]
+}

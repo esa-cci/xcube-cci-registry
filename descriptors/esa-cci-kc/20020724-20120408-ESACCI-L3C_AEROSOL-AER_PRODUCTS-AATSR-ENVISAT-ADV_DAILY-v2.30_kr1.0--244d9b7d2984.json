@@ -1,0 +1,402 @@
+{
+    "attrs": {
+        "Conventions": "CF-1.6",
+        "creator_URL": "http://aatsraerosol.fmi.fi",
+        "creator_email": "larisa.sogacheva@fmi.fi",
+        "creator_name": "Finnish Meteorological Institute",
+        "date_created": "See individual files for more details",
+        "geospatial_lat_max": "90.0",
+        "geospatial_lat_min": "-90.0",
+        "geospatial_lon_max": "180.0",
+        "geospatial_lon_min": "-180.0",
+        "history": "See individual files for more details\nKerchunk file created on 02/21/24",
+        "id": "See individual files for more details",
+        "kerchunk_creation_date": "210224T162046",
+        "kerchunk_revision": 1,
+        "keywords": "satellite,observation,atmosphere",
+        "keywords_vocabulary": "NASA Global Change Master Directory (GCMD) Science Keywords",
+        "license": "ESA CCI Data Policy: free and open access",
+        "naming_authority": "aatsraerosol.fmi.fi",
+        "platform": "ENVISAT",
+        "product_list": "See individual files for more details",
+        "project": "Climate Change Initiative - European Space Agency",
+        "projection": "equirectangular",
+        "references": "http://www.esa-aerosol-cci.org",
+        "resolution": "1x1 degree",
+        "sensor": "AATSR",
+        "standard_name_vocabulary": "NetCDF Climate and Forecast (CF) Metadata Convention version 18",
+        "summary": "Level 3C daily average aerosol properties retrieved using satellite data",
+        "time_coverage_end": "2012-04-08T23:59:59Z",
+        "time_coverage_start": "2002-07-24T00:00:00Z",
+        "title": "Daily ADV aerosol product level 3C",
+        "tracking_id": "See individual files for more details",
+        "version": "2.30"
+    },
+    "bbox": [
+        -180.0,
+        -90.0,
+        180.0,
+        90.0
+    ],
+    "coords": {
+        "file_number": {
+            "attrs": {
+                "axis": "F",
+                "long_name": "file_number",
+                "standard_name": "file_number"
+            },
+            "dims": [
+                "file_number"
+            ],
+            "dtype": "int64",
+            "name": "file_number"
+        },
+        "latitude": {
+            "attrs": {
+                "long_name": "latitude",
+                "standard_name": "latitude",
+                "units": "degrees_north",
+                "valid_range": "[-90.  90.]"
+            },
+            "dims": [
+                "latitude"
+            ],
+            "dtype": "float32",
+            "name": "latitude"
+        },
+        "longitude": {
+            "attrs": {
+                "long_name": "longitude",
+                "standard_name": "longitude",
+                "units": "degrees_east",
+                "valid_range": "[-180.  180.]"
+            },
+            "dims": [
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "longitude"
+        }
+    },
+    "data_id": "20020724-20120408-ESACCI-L3C_AEROSOL-AER_PRODUCTS-AATSR-ENVISAT-ADV_DAILY-v2.30_kr1.0",
+    "data_type": "dataset",
+    "data_vars": {
+        "ANG550-670_mean": {
+            "attrs": {
+                "long_name": "Angstrom coefficient determined with mean AODs at 550 and 670 nm",
+                "units": "1",
+                "valid_range": "[-1.   2.6]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "ANG550-670_mean"
+        },
+        "AOD1600_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical density at 1600 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_mean"
+        },
+        "AOD1600_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical density at 1600 nm",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                180,
+                360
+            ],
+            "dims": [
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD1600_sdev"
+        },
+        "AOD550_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical density at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_mean"
+        },
+        "AOD550_propagated_uncertainty_1": {
+            "attrs": {
+                "long_name": "The propagation of of pixel uncertainties into the average value",
+                "units": "1",
+                "valid_range": "[  0. 100.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_propagated_uncertainty_1"
+        },
+        "AOD550_propagated_uncertainty_2": {
+            "attrs": {
+                "long_name": "The sum of AOD550_sdev and AOD_propagated_uncertainty_1",
+                "units": "1",
+                "valid_range": "[  0. 100.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_propagated_uncertainty_2"
+        },
+        "AOD550_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical density at 550 nm",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_sdev"
+        },
+        "AOD550_uncertainty_mean": {
+            "attrs": {
+                "long_name": "The mean uncertainty of the pixels",
+                "units": "1",
+                "valid_range": "[  0. 100.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_uncertainty_mean"
+        },
+        "AOD550_worst_case_uncertainty": {
+            "attrs": {
+                "long_name": "Worst-case propagation (AOD+sdev)-(AOD-sdev)",
+                "units": "1",
+                "valid_range": "[  0. 100.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD550_worst_case_uncertainty"
+        },
+        "AOD670_mean": {
+            "attrs": {
+                "long_name": "mean aerosol optical density at 670 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_mean"
+        },
+        "AOD670_sdev": {
+            "attrs": {
+                "long_name": "standard deviation of aerosol optical density at 670 nm",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "AOD670_sdev"
+        },
+        "FM_AOD550_mean": {
+            "attrs": {
+                "long_name": "Mean fine mode aerosol optical depth at 550 nm",
+                "standard_name": "atmosphere_optical_thickness_due_to_ambient_aerosol",
+                "units": "1",
+                "valid_range": "[0. 4.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "FM_AOD550_mean"
+        },
+        "fraction_of_water": {
+            "attrs": {
+                "long_name": "Fraction of water",
+                "units": "1",
+                "valid_range": "[0. 1.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "fraction_of_water"
+        },
+        "pixel_count": {
+            "attrs": {
+                "long_name": "number of retrieval pixels in grid cell",
+                "units": "1",
+                "valid_range": "[  1 200]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "int16",
+            "name": "pixel_count"
+        },
+        "quality_flag": {
+            "attrs": {
+                "long_name": "mean quality measure 1=best",
+                "units": "1",
+                "valid_range": "[0. 1.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "quality_flag"
+        },
+        "surface_albedo550_mean": {
+            "attrs": {
+                "long_name": "mean Surface reflectance nadir view at 550 nm",
+                "standard_name": "surface_albedo",
+                "units": "1",
+                "valid_range": "[0. 1.]"
+            },
+            "chunks": [
+                1,
+                180,
+                360
+            ],
+            "dims": [
+                "file_number",
+                "latitude",
+                "longitude"
+            ],
+            "dtype": "float32",
+            "name": "surface_albedo550_mean"
+        }
+    },
+    "dims": {
+        "file_number": 3457,
+        "latitude": 180,
+        "longitude": 360
+    },
+    "spatial_res": 1.0,
+    "time_range": [
+        "2002-07-24",
+        "2012-04-08"
+    ]
+}
